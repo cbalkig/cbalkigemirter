@@ -83,7 +83,7 @@ export const t = {
       cvRole: "Doktora Adayı, Bilgisayar Mühendisliği",
       summary: "Araştırma Profili",
       interests: "Araştırma Alanları",
-      interestList: "Derin Öğrenme, Alan Uyarlama (Domain Adaptation), Medikal Görüntü Analizi, Çok Modlu Öğrenme, Doğal Dil İşleme (NLP), Büyük Dil Modelleri (LLM), Soru Cevaplama (MRQA)",
+      interestList: "Makine Öğrenmesi, Derin Öğrenme, Bilgisayarlı Görü, Medikal Görüntü Analizi, Çok Modlu Öğrenme, Alan Uyarlama, Doğal Dil İşleme, Büyük Dil Modelleri",
       pdfSummary: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora programında tez aşamasında (4.00/4.00, bölüm birincisi; doktora savunması: 25 Aralık 2026). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
     },
     expertise: { title: "Uzmanlık Alanlarım" },
@@ -294,7 +294,7 @@ export const t = {
       cvRole: "Ph.D. Candidate in Computer Engineering",
       summary: "Research Profile",
       interests: "Research Interests",
-      interestList: "Deep Learning, Domain Adaptation, Medical Image Analysis, Multimodal Learning, Natural Language Processing (NLP), Large Language Models (LLM), Question Answering (MRQA)",
+      interestList: "Machine Learning, Deep Learning, Computer Vision, Medical Image Analysis, Multimodal Learning, Domain Adaptation, Natural Language Processing, Large Language Models",
       pdfSummary: "Ph.D. candidate in Computer Engineering at Yeditepe University (GPA 4.00/4.00, ranked 1st; thesis defense: 25 December 2026). Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data. Author of peer-reviewed publications in SCIE-indexed journals (MDPI Applied Sciences) and IEEE conferences; reviewer for the Turkish Journal of Electrical Engineering & Computer Sciences and the European Journal of Radiology. Guest lecturer at HSE University (Moscow) and for Yeditepe's university-wide multidisciplinary AI 401 course; teaching assistant for Artificial Intelligence, Machine Learning, Deep Learning, and Algorithm Analysis courses. 19+ years of industry R&D leadership supervising TÜBİTAK- and EU-funded projects."
     },
     expertise: { title: "Areas of Expertise" },
