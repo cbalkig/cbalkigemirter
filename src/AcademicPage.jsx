@@ -209,6 +209,22 @@ export default function AcademicPage() {
             ))}
           </div>
 
+          <Heading id="cv-references">{a.references}</Heading>
+          <div className="cv-grid three">
+            {d.references.map((x) => (
+              <motion.article className="cv-card cv-reference" key={x.email} {...inView}>
+                <h4>{x.name}</h4>
+                <div className="cv-card-org">{x.org}</div>
+                <ul className="cv-ref-points">
+                  {x.points.map((pt) => (
+                    <li key={pt.label}><strong>{pt.label}{pt.text && ':'}</strong> {pt.text}</li>
+                  ))}
+                </ul>
+                <a href={`mailto:${x.email}`}>{x.email}</a>
+              </motion.article>
+            ))}
+          </div>
+
           <Heading id="cv-projects">{r.projects}</Heading>
           <div className="cv-grid three">
             {d.projects.map((p) => (
@@ -241,22 +257,6 @@ export default function AcademicPage() {
             ))}
           </div>
           <motion.a className="cv-pubs-more" href={`${BASE}career.html${lang === 'tr' ? '?lang=tr' : ''}`} {...inView}>{a.industryMore}</motion.a>
-
-          <Heading id="cv-references">{a.references}</Heading>
-          <div className="cv-grid three">
-            {d.references.map((x) => (
-              <motion.article className="cv-card cv-reference" key={x.email} {...inView}>
-                <h4>{x.name}</h4>
-                <div className="cv-card-org">{x.org}</div>
-                <ul className="cv-ref-points">
-                  {x.points.map((pt) => (
-                    <li key={pt.label}><strong>{pt.label}{pt.text && ':'}</strong> {pt.text}</li>
-                  ))}
-                </ul>
-                <a href={`mailto:${x.email}`}>{x.email}</a>
-              </motion.article>
-            ))}
-          </div>
 
           <motion.div className="academic-cta" {...inView}>
             <a href={`${BASE}C_Balki_Gemirter_Academic_CV_${lang}.pdf`} download={`C_Balki_Gemirter_Academic_CV_${lang}.pdf`} className="btn btn-primary">
