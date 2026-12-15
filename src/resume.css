@@ -220,3 +220,7 @@ a.cv-stat { text-decoration: none; color: inherit; cursor: pointer; }
 .cv-defense strong { font-weight: 600; color: var(--secondary-color); }
 .cv-reference a { display: inline-block; margin-top: 0.6rem; font-size: 0.88rem; font-weight: 600; color: var(--secondary-color); overflow-wrap: anywhere; }
 .cv-reference a:hover { text-decoration: underline; }
+.cv-ref-points { list-style: none; margin: 0.8rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+.cv-ref-points li { position: relative; padding-left: 1.1rem; font-size: 0.88rem; line-height: 1.55; color: #475569; }
+.cv-ref-points li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 2px; background: var(--secondary-color); opacity: 0.75; }
+.cv-ref-points strong { font-weight: 600; color: var(--text-main); }

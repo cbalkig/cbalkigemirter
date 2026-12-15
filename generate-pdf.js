@@ -468,6 +468,8 @@ const generateAcademicHTML = (lang) => {
   .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
   .chip { display: inline-flex; align-items: center; gap: 4px; background: #F8FAFC; border: 1px solid var(--line); border-radius: 50px; padding: 2px 8px; font-size: 8.4px; font-weight: 600; color: var(--text); }
   .chip b { color: var(--accent); background: rgba(225,29,72,0.08); border-radius: 50px; padding: 1px 6px; font-size: 7.6px; white-space: nowrap; }
+  .ref-points { margin-top: 4px; }
+  .ref-points b { color: var(--text); }
   .card.xco { padding: 8px 10px; }
   .xco-head { display: flex; align-items: center; gap: 8px; }
   .xco-head .avatar { position: static; flex-shrink: 0; }
@@ -609,7 +611,7 @@ const generateAcademicHTML = (lang) => {
     <div class="card">
       <h3>${x.name}</h3>
       <div class="proj-co">${x.org}</div>
-      <p>${x.relation}</p>
+      <ul class="ref-points">${x.points.map(pt => `<li><b>${pt.label}${pt.text ? ':' : ''}</b>${pt.text ? ` ${pt.text}` : ''}</li>`).join('')}</ul>
       <p><a href="mailto:${x.email}">${x.email}</a></p>
     </div>`, 3)}
   </div>

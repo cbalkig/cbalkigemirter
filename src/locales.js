@@ -148,9 +148,9 @@ export const t = {
         { date: "2002 - 2007", title: "Lisans (B.Sc.) - Bilgisayar Mühendisliği", company: "Ege Üniversitesi", desc: "Not Ortalaması: 3.34/4.00 (Dördüncülük). Bilgisayar mühendisliği temel disiplinleri ve yazılım mimarisi eğitimi." }
       ],
       references: [
-        { name: "Prof. Dr. Emin Erkan Korkmaz", org: "Yeditepe Üniversitesi · Bilgisayar Mühendisliği", relation: "Ortak yazar; asistanlığı yapılan Yapay Zeka, Makine Öğrenmesi ve Derin Öğrenme derslerinin yürütücüsü", email: "erkan.korkmaz@yeditepe.edu.tr" },
-        { name: "Doç. Dr. Dionysis Goularas", org: "Yeditepe Üniversitesi · Bilgisayar Mühendisliği", relation: "Yüksek lisans tez danışmanı, ortak yazar", email: "dionysisgoularas@yeditepe.edu.tr" },
-        { name: "Prof. Dr. Gürhan Küçük", org: "Yeditepe Üniversitesi · Bilgisayar Mühendisliği", relation: "Bölüm Başkanı, ortak yazar", email: "gkucuk@yeditepe.edu.tr" }
+        { name: "Prof. Dr. Emin Erkan Korkmaz", org: "Yeditepe Üniversitesi · Bilgisayar Mühendisliği", points: [{ label: "Doktora eş danışmanı" }, { label: "Ortak yayınlar", text: "RP-Fuse ve CoDA (Applied Sciences, 2026)" }, { label: "Asistanlığını yaptığım dersler", text: "Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme" }], email: "erkan.korkmaz@yeditepe.edu.tr" },
+        { name: "Doç. Dr. Dionysis Goularas", org: "Yeditepe Üniversitesi · Bilgisayar Mühendisliği", points: [{ label: "Doktora tez danışmanı" }, { label: "Yüksek lisans tez danışmanı" }, { label: "Ortak yayınlar", text: "RP-Fuse ve CoDA (Applied Sciences, 2026), Türkçe Soru Cevaplama Sistemi (JISTA, 2021)" }], email: "dionysisgoularas@yeditepe.edu.tr" },
+        { name: "Prof. Dr. Gürhan Küçük", org: "Yeditepe Üniversitesi · Bilgisayar Mühendisliği", points: [{ label: "Bilgisayar Mühendisliği Bölüm Başkanı" }, { label: "Ortak yayın", text: "SMT çekirdeklerinde başarım ve QoS (IEEE UBMK, 2021)" }], email: "gkucuk@yeditepe.edu.tr" }
       ],
       courseGroups: [
         { title: "Doktora Dersleri", org: "Yeditepe Üniversitesi · Bilgisayar Mühendisliği", items: [{ code: "CSE 660", name: "Yapay Zeka Alanında İleri Konular" }, { code: "CSE 620", name: "Sistem Mimarisinde İleri Konular" }, { code: "CSE 670", name: "Bilgisayar Ağları ve Haberleşmede İleri Konular" }, { code: "CSE 533", name: "İleri Bilgisayar Mimarileri" }, { code: "CSE 574", name: "Paralel İşleme" }, { code: "DATS 511", name: "Uygulamalı İstatistik ve Veri Analizi" }, { code: "CSE 591", name: "Özel Konular" }, { code: "CSE 690", name: "Doktora Semineri" }] },
@@ -359,9 +359,9 @@ export const t = {
         { date: "2002 - 2007", title: "B.Sc. - Computer Engineering", company: "Ege University", desc: "GPA: 3.34/4.00 (Ranked 4th). Education in core computer engineering disciplines and software architecture." }
       ],
       references: [
-        { name: "Prof. Dr. Emin Erkan Korkmaz", org: "Yeditepe University · Computer Engineering", relation: "Co-author; instructor of the Artificial Intelligence, Machine Learning and Deep Learning courses assisted", email: "erkan.korkmaz@yeditepe.edu.tr" },
-        { name: "Assoc. Prof. Dr. Dionysis Goularas", org: "Yeditepe University · Computer Engineering", relation: "M.Sc. thesis supervisor, co-author", email: "dionysisgoularas@yeditepe.edu.tr" },
-        { name: "Prof. Dr. Gürhan Küçük", org: "Yeditepe University · Computer Engineering", relation: "Head of Department, co-author", email: "gkucuk@yeditepe.edu.tr" }
+        { name: "Prof. Dr. Emin Erkan Korkmaz", org: "Yeditepe University · Computer Engineering", points: [{ label: "Ph.D. co-advisor" }, { label: "Joint publications", text: "RP-Fuse and CoDA (Applied Sciences, 2026)" }, { label: "Courses I assist", text: "Artificial Intelligence, Machine Learning, Deep Learning" }], email: "erkan.korkmaz@yeditepe.edu.tr" },
+        { name: "Assoc. Prof. Dr. Dionysis Goularas", org: "Yeditepe University · Computer Engineering", points: [{ label: "Ph.D. thesis advisor" }, { label: "M.Sc. thesis advisor" }, { label: "Joint publications", text: "RP-Fuse and CoDA (Applied Sciences, 2026), Turkish Question Answering System (JISTA, 2021)" }], email: "dionysisgoularas@yeditepe.edu.tr" },
+        { name: "Prof. Dr. Gürhan Küçük", org: "Yeditepe University · Computer Engineering", points: [{ label: "Head of the Computer Engineering Department" }, { label: "Joint publication", text: "Throughput and QoS on SMT Cores (IEEE UBMK, 2021)" }], email: "gkucuk@yeditepe.edu.tr" }
       ],
       courseGroups: [
         { title: "Ph.D. Coursework", org: "Yeditepe University · Computer Engineering", items: [{ code: "CSE 660", name: "Advanced Topics in Artificial Intelligence" }, { code: "CSE 620", name: "Advanced Topics in Systems Architecture" }, { code: "CSE 670", name: "Advanced Topics in Computer Networks and Communications" }, { code: "CSE 533", name: "Advanced Computer Architectures" }, { code: "CSE 574", name: "Parallel Processing" }, { code: "DATS 511", name: "Applied Statistics and Data Analysis" }, { code: "CSE 591", name: "Special Topics" }, { code: "CSE 690", name: "PhD Seminar" }] },
