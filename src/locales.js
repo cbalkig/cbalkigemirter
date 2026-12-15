@@ -38,7 +38,7 @@ export const t = {
       academicTrack: {
         kicker: "Akademik Kariyer",
         title: "Araştırma, yayın ve öğretim",
-        text: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora adayı; doktora savunması Aralık 2026.",
+        text: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora adayı; doktora savunması 25 Aralık 2026.",
         items: [
           "Doktora not ortalaması 4.00 / 4.00, bölüm birincisi",
           "6 hakemli yayın; ikisi SCIE Q2 dergide (MDPI Applied Sciences)",
@@ -76,9 +76,9 @@ export const t = {
       instructorLabel: "Ders Yürütücüsü",
       industry: "Sektör Deneyimi",
       industryMore: "Rol detayları ve projeler için Kariyer & Eğitim sayfasına bakın →",
-      theses: "Tezler", defense: "Tez Savunması", courses: "Dersler", references: "Referanslar", exams: "Akademik Sınavlar",
+      theses: "Tezler", defense: "Tez Savunması", courses: "Dersler", jump: "Sayfa içi gezinme", nav: { pubs: "Yayınlar", teaching: "Öğretim", courses: "Dersler", education: "Eğitim", theses: "Tezler", service: "Görevler", references: "Referanslar", projects: "Projeler", industry: "Sektör", skills: "Yetkinlikler", experience: "Deneyim", certs: "Sertifikalar" }, references: "Referanslar", exams: "Akademik Sınavlar",
       ongoing: "Devam Ediyor", completed: "Tamamlandı",
-      abstract: "Özet (Abstract)", cite: "BibTeX", copied: "Kopyalandı!", thesisPdf: "Tez (PDF)",
+      abstract: "Özet", cite: "BibTeX", copied: "Kopyalandı!", thesisPdf: "Tez (PDF)",
       backHome: "Ana Sayfa", downloadCV: "Akademik CV İndir (PDF)",
       cvRole: "Doktora Adayı, Bilgisayar Mühendisliği",
       summary: "Araştırma Profili",
@@ -143,8 +143,8 @@ export const t = {
         }
       ],
       education: [
-        { date: "2020 - Ocak 2027", title: "Doktora (Ph.D.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", defense: "25 Aralık 2026", desc: "Not Ortalaması: 4.00/4.00 (Birincilik, Tam Burslu). Tez: Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı." },
-        { date: "2018 - 2020", title: "Yüksek Lisans (M.Sc.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", desc: "Not Ortalaması: 3.86/4.00 (Birincilik). Tez: Derin Öğrenme Ağlarına (BERT) Dayalı Türkçe Soru Cevaplama Sistemi.", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
+        { date: "2020 - Ocak 2027", title: "Doktora (Ph.D.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", defense: "25 Aralık 2026", advisors: "Danışman: Doç. Dr. Dionysis Goularas · Eş danışman: Prof. Dr. E. Erkan Korkmaz", desc: "Not Ortalaması: 4.00/4.00 (Birincilik, Tam Burslu). Tez: Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı." },
+        { date: "2018 - 2020", title: "Yüksek Lisans (M.Sc.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", desc: "Not Ortalaması: 3.86/4.00 (Birincilik). Tez: Derin Öğrenme Ağlarına (BERT) Dayalı Türkçe Soru Cevaplama Sistemi.", advisors: "Danışman: Doç. Dr. Dionysis Goularas", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
         { date: "2002 - 2007", title: "Lisans (B.Sc.) - Bilgisayar Mühendisliği", company: "Ege Üniversitesi", desc: "Not Ortalaması: 3.34/4.00 (Dördüncülük). Bilgisayar mühendisliği temel disiplinleri ve yazılım mimarisi eğitimi." }
       ],
       references: [
@@ -249,7 +249,7 @@ export const t = {
       academicTrack: {
         kicker: "Academic Career",
         title: "Research, publications and teaching",
-        text: "Ph.D. candidate in Computer Engineering at Yeditepe University; thesis defense in December 2026.",
+        text: "Ph.D. candidate in Computer Engineering at Yeditepe University; thesis defense on 25 December 2026.",
         items: [
           "Ph.D. GPA 4.00 / 4.00, ranked 1st",
           "6 peer-reviewed publications, two in SCIE Q2 journals (MDPI Applied Sciences)",
@@ -287,7 +287,7 @@ export const t = {
       instructorLabel: "Course Instructor",
       industry: "Industry Experience",
       industryMore: "See the Resume page for role details and projects →",
-      theses: "Theses", defense: "Thesis Defense", courses: "Courses", references: "References", exams: "Academic Exams",
+      theses: "Theses", defense: "Thesis Defense", courses: "Courses", jump: "On this page", nav: { pubs: "Publications", teaching: "Teaching", courses: "Courses", education: "Education", theses: "Theses", service: "Service", references: "References", projects: "Projects", industry: "Industry", skills: "Skills", experience: "Experience", certs: "Certifications" }, references: "References", exams: "Academic Exams",
       ongoing: "In Progress", completed: "Completed",
       abstract: "Abstract", cite: "BibTeX", copied: "Copied!", thesisPdf: "Thesis (PDF)",
       backHome: "Home", downloadCV: "Download Academic CV (PDF)",
@@ -354,8 +354,8 @@ export const t = {
         }
       ],
       education: [
-        { date: "2020 - Jan 2027", title: "Ph.D. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", defense: "25 December 2026", desc: "GPA: 4.00/4.00 (Ranked 1st, Full Scholarship). Thesis: Incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data." },
-        { date: "2018 - 2020", title: "M.Sc. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", desc: "GPA: 3.86/4.00 (Ranked 1st). Thesis: A Turkish Question Answering System Based on Deep Learning Networks (BERT).", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
+        { date: "2020 - Jan 2027", title: "Ph.D. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", defense: "25 December 2026", advisors: "Advisor: Assoc. Prof. Dr. Dionysis Goularas · Co-advisor: Prof. Dr. E. Erkan Korkmaz", desc: "GPA: 4.00/4.00 (Ranked 1st, Full Scholarship). Thesis: Incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data." },
+        { date: "2018 - 2020", title: "M.Sc. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", desc: "GPA: 3.86/4.00 (Ranked 1st). Thesis: A Turkish Question Answering System Based on Deep Learning Networks (BERT).", advisors: "Advisor: Assoc. Prof. Dr. Dionysis Goularas", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
         { date: "2002 - 2007", title: "B.Sc. - Computer Engineering", company: "Ege University", desc: "GPA: 3.34/4.00 (Ranked 4th). Education in core computer engineering disciplines and software architecture." }
       ],
       references: [

@@ -1,8 +1,10 @@
 import { useState, useEffect } from 'react';
+import { Download } from 'lucide-react';
 import { t } from './locales';
 import Resume from './Resume';
 import SiteNav from './SiteNav';
 import SiteFooter from './SiteFooter';
+import PageNav from './PageNav';
 import './App.css';
 import './resume.css';
 
@@ -28,6 +30,8 @@ export default function CareerPage() {
     window.history.pushState({}, '', url);
   };
 
+  const n = t[lang].academic.nav;
+
   return (
     <>
       <SiteNav lang={lang} active="career" onToggleLang={toggleLanguage} />
@@ -37,9 +41,14 @@ export default function CareerPage() {
           <div className="cv-intro">
             <h1 className="section-title">{t[lang].resume.title}</h1>
             <p className="section-subtitle">{t[lang].resume.subtitle}</p>
+            <a href={`${import.meta.env.BASE_URL}C_Balki_Gemirter_CV_${lang}.pdf`} download className="btn btn-white hero-cv">
+              <Download size={18} /> {t[lang].resume.downloadCV}
+            </a>
           </div>
         </div>
       </header>
+
+      <PageNav label={t[lang].academic.jump} items={[['cv-skills', n.skills], ['cv-experience', n.experience], ['cv-education', n.education], ['cv-publications', n.pubs], ['cv-projects', n.projects], ['cv-certifications', n.certs]]} />
 
       <main className="subpage">
         <Resume lang={lang} />

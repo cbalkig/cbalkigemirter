@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Check, Copy, Download, ExternalLink, FileText, GraduationCap } from 'lucide-react';
 import SiteNav from './SiteNav';
 import SiteFooter from './SiteFooter';
+import PageNav from './PageNav';
 import { t } from './locales';
 import { PUBLICATIONS, ACADEMIC_PROFILES, parseEdu, groupByCompany, tenure } from './cvData';
 import { Logo, Heading, EduCard, inView } from './cvComponents';
@@ -14,6 +15,7 @@ const BASE = import.meta.env.BASE_URL;
 // Expanded publication card: abstract + one-click BibTeX, so visitors can cite with zero friction.
 function PubCard({ pub, index, a }) {
   const [copied, setCopied] = useState(false);
+  const [open, setOpen] = useState(false);
   const copyBibtex = async () => {
     try {
       await navigator.clipboard.writeText(pub.bibtex);
@@ -32,15 +34,14 @@ function PubCard({ pub, index, a }) {
           ? <a className="cv-pub-title" href={pub.url} target="_blank" rel="noopener noreferrer">{titleBody}</a>
           : titleBody}</h4>
         <div className="cv-pub-meta"><strong>{pub.venue}</strong><span>{pub.authors}</span></div>
-        {pub.abstract && (
-          <details className="cv-abstract">
-            <summary>{a.abstract}</summary>
-            <p>{pub.abstract}</p>
-          </details>
-        )}
         <div className="cv-pub-actions">
+          {pub.abstract && (
+            <button type="button" className={`cv-pub-action cv-abstract-toggle${open ? ' open' : ''}`} aria-expanded={open} aria-controls={`abstract-${index}`} onClick={() => setOpen(!open)}>
+              {a.abstract}
+            </button>
+          )}
           {pub.url && (
-            <a className="cv-pub-action" href={pub.url} target="_blank" rel="noopener noreferrer">
+            <a className="cv-pub-action cv-pub-doi" href={pub.url} target="_blank" rel="noopener noreferrer">
               <ExternalLink size={14} /> {pub.doi ? `DOI: ${pub.doi}` : 'PDF'}
             </a>
           )}
@@ -50,6 +51,7 @@ function PubCard({ pub, index, a }) {
             </button>
           )}
         </div>
+        {pub.abstract && <p className="cv-abstract-text" id={`abstract-${index}`} hidden={!open}>{pub.abstract}</p>}
       </div>
     </motion.article>
   );
@@ -89,6 +91,7 @@ export default function AcademicPage() {
           <motion.div className="cv-intro" initial="hidden" animate="visible" variants={inView.variants}>
             <h1 className="section-title">{a.title}</h1>
             <p className="section-subtitle">{a.role}</p>
+            <p className="hero-interests"><span>{a.interests}:</span> {a.interestList.split(', ').join(' · ')}</p>
             {profiles.length > 0 && (
               <div className="academic-profiles">
                 {profiles.map((p) => (
@@ -98,12 +101,22 @@ export default function AcademicPage() {
                 ))}
               </div>
             )}
+            <a href={`${BASE}C_Balki_Gemirter_Academic_CV_${lang}.pdf`} download className="btn btn-white hero-cv">
+              <Download size={18} /> {a.downloadCV}
+            </a>
           </motion.div>
         </div>
       </header>
 
+      <PageNav label={a.jump} items={[['cv-publications', a.nav.pubs], ['cv-teaching', a.nav.teaching], ['cv-courses', a.nav.courses], ['cv-education', a.nav.education], ['cv-theses', a.nav.theses], ['cv-service', a.nav.service], ['cv-references', a.nav.references], ['cv-projects', a.nav.projects], ['cv-industry', a.nav.industry]]} />
+
       <section className="section resume academic">
         <div className="container">
+          <Heading id="cv-publications">{r.pubs}</Heading>
+          <div className="cv-pubs">
+            {PUBLICATIONS.map((pub, i) => <PubCard pub={pub} index={i} a={a} key={pub.title} />)}
+          </div>
+
           <Heading id="cv-teaching">{a.teaching}</Heading>
           <div className="cv-grid two align-start">
             {d.teaching.map((x) => (
@@ -120,29 +133,24 @@ export default function AcademicPage() {
             ))}
           </div>
 
-          <Heading id="cv-publications">{r.pubs}</Heading>
-          <div className="cv-pubs">
-            {PUBLICATIONS.map((pub, i) => <PubCard pub={pub} index={i} a={a} key={pub.title} />)}
-          </div>
-
-          <Heading id="cv-education">{r.education}</Heading>
-          <div className="cv-grid three">
-            {d.education.map((edu) => <EduCard edu={edu} defenseLabel={a.defense} key={edu.title} />)}
-          </div>
-
           <Heading id="cv-courses">{a.courses}</Heading>
-          <div className="cv-grid two align-start">
+          <div className="cv-grid two">
             {d.courseGroups.map((g) => (
               <motion.article className="cv-card" key={g.title} {...inView}>
                 <h4>{g.title}</h4>
                 <div className="cv-card-org">{g.org}</div>
-                <ul className="cv-course-list">
+                <ul className={`cv-course-list${g.items.some((c) => c.code) ? '' : ' split'}`}>
                   {g.items.map((c) => (
                     <li key={c.name}>{c.name} {c.code && <span className="cv-course-code">{c.code}</span>}</li>
                   ))}
                 </ul>
               </motion.article>
             ))}
+          </div>
+
+          <Heading id="cv-education">{r.education}</Heading>
+          <div className="cv-grid three">
+            {d.education.map((edu) => <EduCard edu={edu} defenseLabel={a.defense} key={edu.title} />)}
           </div>
 
           <Heading id="cv-theses">{a.theses}</Heading>
@@ -157,6 +165,7 @@ export default function AcademicPage() {
                 </div>
                 <h4><GraduationCap size={18} className="cv-thesis-icon" /> {parsed.thesis}</h4>
                 <div className="cv-card-org">{edu.title} · {edu.company}</div>
+                {edu.advisors && edu.advisors.split(' · ').map((x) => <p key={x}>{x}</p>)}
                 {edu.defense && <div className="cv-defense">{a.defense}: <strong>{edu.defense}</strong></div>}
                 {edu.thesisUrl && (
                   <a className="cv-pub-action" href={`${BASE}${edu.thesisUrl}`} target="_blank" rel="noopener noreferrer">

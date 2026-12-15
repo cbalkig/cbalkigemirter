@@ -167,6 +167,8 @@ const CV_CSS = `
   .gpa-max { font-size: 9px; font-weight: 600; color: var(--muted); }
   .gpa-note { margin-left: auto; align-self: center; font-size: 7.8px; font-weight: 700; color: #B45309; background: #FEF3C7; border-radius: 50px; padding: 2px 7px; white-space: nowrap; }
   .thesis { border-top: 1px dashed var(--line); padding-top: 5px; font-size: 8.8px; line-height: 1.42; color: var(--body); }
+  .skills p { font-size: 9.2px; line-height: 1.45; color: var(--body); margin-bottom: 2px; }
+  .skills b { font-weight: 600; color: var(--accent); }
   .defense { margin-top: 4px; font-size: 8.8px; color: var(--body); }
   .defense b { color: var(--accent); }
   .thesis-label { display: block; font-size: 7.4px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1px; }
@@ -278,6 +280,9 @@ const generateHTML = (lang) => {
   <h2>${r.summary}</h2>
   <p class="summary">${summary}</p>
 
+  <h2>${data.ats.skills}</h2>
+  <div class="skills">${data.ats.skillGroups.map(g => `<p><b>${g.label}:</b> ${g.items}</p>`).join('')}</div>
+
   <h2>${r.experience}</h2>
   ${d.experienceGroups.map(group => {
     const band = `<div class="band"><div class="group-header"><span class="group-title">${ink(group.title.toLocaleUpperCase(lang), INK.outfitBold, 11.2, { spacing: 1.2 })}</span><span class="period">${ink(group.period, INK.outfitSemi, 8.6)}</span></div><div class="group-desc">${ink(group.desc, INK.inter, 9, { italic: true, wrap: true })}</div></div>`;
@@ -321,7 +326,14 @@ const generateHTML = (lang) => {
 
   <h2>${r.service}</h2>
   <div class="svc-rows">
-  ${rows(d.service, svc => `
+  ${rows(d.service.filter(s => !s.teaching), svc => `
+    <div class="card svc">
+      ${avatar(svc.org)}
+      <h3>${svc.org}</h3>
+      <div class="meta"><span class="co">${svc.role}</span>${badge(svc.badge, svc.badgeColor)}</div>
+      ${svc.desc ? `<p>${svc.desc}</p>` : ''}
+    </div>`, 3)}
+  ${rows(d.service.filter(s => s.teaching), svc => `
     <div class="card svc">
       ${avatar(svc.org)}
       <h3>${svc.org}</h3>
@@ -477,6 +489,7 @@ const generateAcademicHTML = (lang) => {
   .course-list.coded li { padding-left: 56px; }
   .course-list.coded li::before { display: none; }
   .course-list.coded b { display: inline-block; width: 56px; margin-left: -56px; font-weight: 600; color: var(--accent); white-space: nowrap; }
+  .advisors { margin-top: 3px; color: var(--text); }
   .ref-points { margin-top: 4px; }
   .ref-points b { color: var(--text); }
   .card.xco { padding: 8px 10px; }
@@ -530,7 +543,7 @@ const generateAcademicHTML = (lang) => {
       <h3>${edu.title}</h3>
       <div class="edu-school">${edu.company}${edu.medium ? `<span class="medium">${edu.medium}</span>` : ''}</div>
       ${e.gpa ? `<div class="gpa"><span class="gpa-num">${e.gpa}</span><span class="gpa-max">/ ${e.max}</span><span class="gpa-note">${e.note}</span></div>` : ''}
-      ${e.thesis ? `<div class="thesis"><span class="thesis-label">${r.thesis}</span>${e.thesis}</div>` : (e.rest ? `<div class="thesis">${e.rest}</div>` : '')}
+      ${e.thesis ? `<div class="thesis"><span class="thesis-label">${r.thesis}</span>${e.thesis}${edu.advisors ? `<div class="advisors">${edu.advisors.split(' · ').join('<br>')}</div>` : ''}</div>` : (e.rest ? `<div class="thesis">${e.rest}</div>` : '')}
       ${edu.defense ? `<div class="defense">${data.academic.defense}: <b>${edu.defense}</b></div>` : ''}
     </div>`; }).join('')}
   </div>

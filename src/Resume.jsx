@@ -42,6 +42,16 @@ export default function Resume({ lang }) {
           ))}
         </div>
 
+        <Heading id="cv-skills">{L.ats.skills}</Heading>
+        <motion.dl className="cv-skills" {...inView}>
+          {L.ats.skillGroups.map((g) => (
+            <div key={g.label}>
+              <dt>{g.label}</dt>
+              <dd>{g.items}</dd>
+            </div>
+          ))}
+        </motion.dl>
+
         <Heading id="cv-experience">{r.experience}</Heading>
         {d.experienceGroups.map((group) => (
           <div className="cv-xgroup" key={group.title}>
@@ -88,7 +98,7 @@ export default function Resume({ lang }) {
           </div>
         ))}
 
-        <Heading>{r.education}</Heading>
+        <Heading id="cv-education">{r.education}</Heading>
         <div className="cv-grid three">
           {d.education.map((edu) => (
             <EduCard edu={edu} defenseLabel={t[lang].academic.defense} thesisLabel={r.thesis} thesisHref={`${academicUrl}#cv-theses`} key={edu.title} />
