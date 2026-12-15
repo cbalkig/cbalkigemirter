@@ -144,7 +144,7 @@ export const t = {
       ],
       education: [
         { date: "2020 - Ocak 2027", title: "Doktora (Ph.D.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", defense: "25 Aralık 2026", desc: "Not Ortalaması: 4.00/4.00 (Birincilik, Tam Burslu). Tez: Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı." },
-        { date: "2018 - 2020", title: "Yüksek Lisans (M.Sc.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", desc: "Not Ortalaması: 3.87/4.00 (Birincilik). Tez: Derin Öğrenme Ağlarına (BERT) Dayalı Türkçe Soru Cevaplama Sistemi.", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
+        { date: "2018 - 2020", title: "Yüksek Lisans (M.Sc.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", desc: "Not Ortalaması: 3.86/4.00 (Birincilik). Tez: Derin Öğrenme Ağlarına (BERT) Dayalı Türkçe Soru Cevaplama Sistemi.", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
         { date: "2002 - 2007", title: "Lisans (B.Sc.) - Bilgisayar Mühendisliği", company: "Ege Üniversitesi", desc: "Not Ortalaması: 3.34/4.00 (Dördüncülük). Bilgisayar mühendisliği temel disiplinleri ve yazılım mimarisi eğitimi." }
       ],
       references: [
@@ -355,7 +355,7 @@ export const t = {
       ],
       education: [
         { date: "2020 - Jan 2027", title: "Ph.D. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", defense: "25 December 2026", desc: "GPA: 4.00/4.00 (Ranked 1st, Full Scholarship). Thesis: Incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data." },
-        { date: "2018 - 2020", title: "M.Sc. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", desc: "GPA: 3.87/4.00 (Ranked 1st). Thesis: A Turkish Question Answering System Based on Deep Learning Networks (BERT).", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
+        { date: "2018 - 2020", title: "M.Sc. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", desc: "GPA: 3.86/4.00 (Ranked 1st). Thesis: A Turkish Question Answering System Based on Deep Learning Networks (BERT).", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
         { date: "2002 - 2007", title: "B.Sc. - Computer Engineering", company: "Ege University", desc: "GPA: 3.34/4.00 (Ranked 4th). Education in core computer engineering disciplines and software architecture." }
       ],
       references: [
