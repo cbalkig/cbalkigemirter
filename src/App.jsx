@@ -4,6 +4,7 @@ import {
   ArrowRight, Check, Download, Briefcase, FlaskConical, Sparkles,
 } from 'lucide-react';
 import { motion, MotionConfig } from 'framer-motion';
+import { reveal } from './reveal';
 import { t } from './locales';
 import { PUBLICATIONS, groupByCompany } from './cvData';
 import { Logo } from './cvComponents';
@@ -19,7 +20,7 @@ const fadeUp = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1] } },
 };
 const stagger = { hidden: {}, visible: { transition: { staggerChildren: 0.08 } } };
-const inView = { initial: 'hidden', whileInView: 'visible', viewport: { once: true, margin: '-80px' } };
+const inView = reveal('-80px');
 
 const practiceIcons = [BrainCircuit, Activity, LineChart, Lightbulb, MessageSquare, Radio];
 const serviceIcons = [Target, LineChart, Cpu, BrainCircuit, GraduationCap];

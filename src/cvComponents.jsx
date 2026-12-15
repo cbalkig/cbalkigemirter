@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
 import { findLogo, monogram, parseEdu } from './cvData';
+import { reveal } from './reveal';
 
 // Shared building blocks for the Resume and Academic sections.
 
@@ -8,7 +9,7 @@ const fadeUp = {
   hidden: { opacity: 0, y: 24 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' } },
 };
-export const inView = { initial: 'hidden', whileInView: 'visible', viewport: { once: true, margin: '-60px' }, variants: fadeUp };
+export const inView = { ...reveal('-60px'), variants: fadeUp };
 const BASE = import.meta.env.BASE_URL;
 
 export function Logo({ company }) {

@@ -301,7 +301,7 @@
   transform-origin: left;
   transition: transform 0.5s var(--ease);
 }
-.expertise-card:hover::before { transform: scaleX(1); }
+@media (hover: hover) { .expertise-card:hover::before { transform: scaleX(1); } }
 .expertise-icon { margin-bottom: 1.5rem; color: var(--primary-color); }
 .expertise-card h3 { font-size: 1.12rem; line-height: 1.35; margin-bottom: 0.7rem; }
 .expertise-card p { font-size: 0.93rem; line-height: 1.65; color: var(--text-light); }
@@ -315,12 +315,12 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   transition: background-color 0.4s var(--ease);
 }
-.service-card:hover { background-color: rgba(255, 255, 255, 0.03); }
+@media (hover: hover) { .service-card:hover { background-color: rgba(255, 255, 255, 0.03); } }
 .service-card > svg { margin-bottom: 1.5rem; color: var(--accent-on-dark); }
 .service-card h3 { font-size: 1.12rem; margin-bottom: 0.65rem; color: #F8FAFC; }
 .service-card p { font-size: 0.93rem; line-height: 1.65; color: var(--on-dark-muted); }
 .service-card.cta { display: flex; flex-direction: column; background-color: #FFFFFF; }
-.service-card.cta:hover { background-color: #FFFFFF; }
+@media (hover: hover) { .service-card.cta:hover { background-color: #FFFFFF; } }
 .service-card.cta h3 { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 500; line-height: 1.2; color: var(--primary-color); }
 .service-card.cta p { color: var(--ink-soft); margin-bottom: 1.75rem; }
 .service-card.cta .btn { align-self: flex-start; margin-top: auto; }
