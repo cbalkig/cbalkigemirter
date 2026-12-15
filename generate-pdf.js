@@ -468,6 +468,15 @@ const generateAcademicHTML = (lang) => {
   .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
   .chip { display: inline-flex; align-items: center; gap: 4px; background: #F8FAFC; border: 1px solid var(--line); border-radius: 50px; padding: 2px 8px; font-size: 8.4px; font-weight: 600; color: var(--text); }
   .chip b { color: var(--accent); background: rgba(225,29,72,0.08); border-radius: 50px; padding: 1px 6px; font-size: 7.6px; white-space: nowrap; }
+  .course-card { padding: 9px 12px; }
+  .card.course-card h3 { font-size: 11.4px; font-weight: 700; }
+  .course-list { margin-top: 6px; border-top: 1px solid var(--line); padding-top: 5px; columns: 2; column-gap: 12px; }
+  .course-list li { font-size: 9.6px; line-height: 1.3; color: var(--text); padding: 1.6px 0 1.6px 10px; break-inside: avoid; }
+  .course-list li::before { top: 6px; }
+  .course-list.coded { columns: 1; }
+  .course-list.coded li { padding-left: 56px; }
+  .course-list.coded li::before { display: none; }
+  .course-list.coded b { display: inline-block; width: 56px; margin-left: -56px; font-weight: 600; color: var(--accent); white-space: nowrap; }
   .ref-points { margin-top: 4px; }
   .ref-points b { color: var(--text); }
   .card.xco { padding: 8px 10px; }
@@ -529,14 +538,6 @@ const generateAcademicHTML = (lang) => {
     ${d.exams.map(x => `<div class="exam"><span class="score">${x.score}</span><div><div class="name">${x.name}<span class="date">${x.year}</span></div><div class="desc">${x.desc}</div></div></div>`).join('')}
   </div>
 
-  <h2>${a.courses}</h2>
-  ${rows(d.courseGroups, g => `
-    <div class="card">
-      <h3>${g.title}</h3>
-      <div class="proj-co">${g.org}</div>
-      <p>${g.items.map(c => c.code ? `${c.name} (${c.code})` : c.name).join(', ')}</p>
-    </div>`)}
-
   <div class="keep-pubs">
     <h2>${r.pubs}</h2>
     ${PUBLICATIONS.slice(0, 2).map((pub, i) => pubItem(pub, i)).join('')}
@@ -554,6 +555,14 @@ const generateAcademicHTML = (lang) => {
     </div>`)}
   </div>
 
+  <h2>${a.courses}</h2>
+  ${rows(d.courseGroups, g => `
+    <div class="card course-card">
+      <h3>${g.title}</h3>
+      <div class="proj-co">${g.org}</div>
+      <ul class="course-list${g.items.some(c => c.code) ? ' coded' : ''}">${g.items.map(c => `<li>${c.code ? `<b>${c.code}</b> ` : ''}<span>${c.name}</span></li>`).join('')}</ul>
+    </div>`)}
+
   <h2>${r.service}</h2>
   <div class="svc-rows">
   ${rows(d.service.filter(s => !s.teaching), svc => `
@@ -564,7 +573,7 @@ const generateAcademicHTML = (lang) => {
       ${svc.courses
         ? `<div class="chips">${svc.courses.map(c => `<span class="chip">${c.name} <b>${c.code}</b></span>`).join('')}</div>`
         : (svc.desc ? `<p>${svc.desc}</p>` : '')}
-    </div>`)}
+    </div>`, 3)}
   </div>
 
   <h2>${r.projects}</h2>
