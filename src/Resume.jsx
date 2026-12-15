@@ -42,16 +42,6 @@ export default function Resume({ lang }) {
           ))}
         </div>
 
-        <Heading id="cv-skills">{L.ats.skills}</Heading>
-        <motion.dl className="cv-skills" {...inView}>
-          {L.ats.skillGroups.map((g) => (
-            <div key={g.label}>
-              <dt>{g.label}</dt>
-              <dd>{g.items}</dd>
-            </div>
-          ))}
-        </motion.dl>
-
         <Heading id="cv-experience">{r.experience}</Heading>
         {d.experienceGroups.map((group) => (
           <div className="cv-xgroup" key={group.title}>

@@ -241,11 +241,6 @@ a.cv-stat { text-decoration: none; color: inherit; cursor: pointer; }
 .page-nav a:hover { color: var(--primary-color); }
 .page-nav a.active { color: var(--secondary-color); border-bottom-color: var(--secondary-color); }
 
-/* skills */
-.cv-skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 2.5rem; margin: 0; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 18px; padding: 1.6rem 1.75rem; }
-.cv-skills dt { font-size: 0.95rem; font-weight: 600; color: var(--secondary-color); }
-.cv-skills dd { margin: 0.35rem 0 0; font-size: 0.92rem; line-height: 1.65; color: #475569; }
-@media (max-width: 680px) { .cv-skills { grid-template-columns: 1fr; padding: 1.2rem; } }
 .cv-gpa .note { white-space: nowrap; }
 @media (min-width: 1025px) { .cv-edu .cv-gpa .note { padding: 0.25rem 0.5rem; font-size: 0.68rem; } .cv-edu .cv-gpa { gap: 0.3rem; } }
 .cv-thesis-card p + p { margin-top: 0.15rem; }

@@ -48,7 +48,7 @@ export default function CareerPage() {
         </div>
       </header>
 
-      <PageNav label={t[lang].academic.jump} items={[['cv-skills', n.skills], ['cv-experience', n.experience], ['cv-education', n.education], ['cv-publications', n.pubs], ['cv-projects', n.projects], ['cv-certifications', n.certs]]} />
+      <PageNav label={t[lang].academic.jump} items={[['cv-experience', n.experience], ['cv-education', n.education], ['cv-publications', n.pubs], ['cv-projects', n.projects], ['cv-certifications', n.certs]]} />
 
       <main className="subpage">
         <Resume lang={lang} />
