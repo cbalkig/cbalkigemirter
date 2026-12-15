@@ -29,7 +29,7 @@ export function Heading({ id, children }) {
 }
 
 // Education card; thesisLabel/thesisHref render the thesis line (omitted when the page has its own theses section).
-export function EduCard({ edu, thesisLabel, thesisHref }) {
+export function EduCard({ edu, thesisLabel, thesisHref, defenseLabel }) {
   const e = parseEdu(edu.desc);
   return (
     <motion.article className="cv-edu" {...inView}>
@@ -54,6 +54,7 @@ export function EduCard({ edu, thesisLabel, thesisHref }) {
             : e.rest}
         </div>
       )}
+      {edu.defense && <div className="cv-defense">{defenseLabel}: <strong>{edu.defense}</strong></div>}
     </motion.article>
   );
 }

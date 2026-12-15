@@ -212,3 +212,11 @@ a.cv-stat { text-decoration: none; color: inherit; cursor: pointer; }
 
 .academic-cta { display: flex; flex-direction: column; align-items: center; gap: 1rem; margin-top: 3.5rem; }
 .academic-cta .btn { display: inline-flex; align-items: center; gap: 0.5rem; }
+
+/* full course list, grouped by degree */
+.cv-course-list { list-style: none; margin: 0.9rem 0 0; padding: 0; }
+.cv-course-list li { padding: 0.45rem 0; border-top: 1px solid #E2E8F0; font-size: 0.9rem; line-height: 1.5; color: var(--text-main); }
+.cv-defense { margin-top: 0.75rem; font-size: 0.88rem; color: #475569; }
+.cv-defense strong { font-weight: 600; color: var(--secondary-color); }
+.cv-reference a { display: inline-block; margin-top: 0.6rem; font-size: 0.88rem; font-weight: 600; color: var(--secondary-color); overflow-wrap: anywhere; }
+.cv-reference a:hover { text-decoration: underline; }

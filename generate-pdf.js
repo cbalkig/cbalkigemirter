@@ -167,6 +167,8 @@ const CV_CSS = `
   .gpa-max { font-size: 9px; font-weight: 600; color: var(--muted); }
   .gpa-note { margin-left: auto; align-self: center; font-size: 7.8px; font-weight: 700; color: #B45309; background: #FEF3C7; border-radius: 50px; padding: 2px 7px; white-space: nowrap; }
   .thesis { border-top: 1px dashed var(--line); padding-top: 5px; font-size: 8.8px; line-height: 1.42; color: var(--body); }
+  .defense { margin-top: 4px; font-size: 8.8px; color: var(--body); }
+  .defense b { color: var(--accent); }
   .thesis-label { display: block; font-size: 7.4px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1px; }
 
   /* ---------- cards ---------- */
@@ -295,6 +297,7 @@ const generateHTML = (lang) => {
       <div class="edu-school">${edu.company}${edu.medium ? `<span class="medium">${edu.medium}</span>` : ''}</div>
       ${e.gpa ? `<div class="gpa"><span class="gpa-num">${e.gpa}</span><span class="gpa-max">/ ${e.max}</span><span class="gpa-note">${e.note}</span></div>` : ''}
       ${e.thesis ? `<div class="thesis"><span class="thesis-label">${r.thesis}</span>${e.thesis}</div>` : (e.rest ? `<div class="thesis">${e.rest}</div>` : '')}
+      ${edu.defense ? `<div class="defense">${data.academic.defense}: <b>${edu.defense}</b></div>` : ''}
     </div>`; }).join('')}
   </div>
   <div class="exam-row">
@@ -404,7 +407,7 @@ const generateATSHTML = (lang) => {
   ${d.experienceGroups.flatMap(g => g.items).map(x => entry(x.title, [x.company, x.date], ul(splitBullets(x.desc, lang)))).join('')}
 
   <h2>${a.education}</h2>
-  ${d.education.map(e => entry(e.title, [e.company, e.medium, e.date], e.desc.split(/(?<=\.)\s+(?=(?:Tez|Thesis):)/).map(l => `<p>${l}</p>`).join(''))).join('')}
+  ${d.education.map(e => entry(e.title, [e.company, e.medium, e.date], e.desc.split(/(?<=\.)\s+(?=(?:Tez|Thesis):)/).concat(e.defense ? `${data.academic.defense}: ${e.defense}` : []).map(l => `<p>${l}</p>`).join(''))).join('')}
   ${d.exams.map(x => `<p><b>${x.name}:</b> ${x.score} (${x.year}) - ${x.desc}</p>`).join('')}
 
   <h2>${a.pubs}</h2>
@@ -517,11 +520,20 @@ const generateAcademicHTML = (lang) => {
       <div class="edu-school">${edu.company}${edu.medium ? `<span class="medium">${edu.medium}</span>` : ''}</div>
       ${e.gpa ? `<div class="gpa"><span class="gpa-num">${e.gpa}</span><span class="gpa-max">/ ${e.max}</span><span class="gpa-note">${e.note}</span></div>` : ''}
       ${e.thesis ? `<div class="thesis"><span class="thesis-label">${r.thesis}</span>${e.thesis}</div>` : (e.rest ? `<div class="thesis">${e.rest}</div>` : '')}
+      ${edu.defense ? `<div class="defense">${data.academic.defense}: <b>${edu.defense}</b></div>` : ''}
     </div>`; }).join('')}
   </div>
   <div class="exam-row">
     ${d.exams.map(x => `<div class="exam"><span class="score">${x.score}</span><div><div class="name">${x.name}<span class="date">${x.year}</span></div><div class="desc">${x.desc}</div></div></div>`).join('')}
   </div>
+
+  <h2>${a.courses}</h2>
+  ${rows(d.courseGroups, g => `
+    <div class="card">
+      <h3>${g.title}</h3>
+      <div class="proj-co">${g.org}</div>
+      <p>${g.items.map(c => c.code ? `${c.name} (${c.code})` : c.name).join(', ')}</p>
+    </div>`)}
 
   <div class="keep-pubs">
     <h2>${r.pubs}</h2>
@@ -589,6 +601,17 @@ const generateAcademicHTML = (lang) => {
       ${badge(c.company, '#0EA5E9')}
       <div><div class="name">${c.title}</div><div class="issuer">${c.date}</div></div>
     </div>`).join('')}
+  </div>
+
+  <div style="break-inside: avoid">
+  <h2>${a.references}</h2>
+  ${rows(d.references, x => `
+    <div class="card">
+      <h3>${x.name}</h3>
+      <div class="proj-co">${x.org}</div>
+      <p>${x.relation}</p>
+      <p><a href="mailto:${x.email}">${x.email}</a></p>
+    </div>`, 3)}
   </div>
 
 </body>

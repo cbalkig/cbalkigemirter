@@ -65,7 +65,6 @@ export default function AcademicPage() {
   const theses = d.education
     .map((edu) => ({ edu, parsed: parseEdu(edu.desc) }))
     .filter(({ parsed }) => parsed.thesis);
-  const isOngoing = (date) => /beklenen|expected/i.test(date);
   const profiles = ACADEMIC_PROFILES.filter((p) => p.url);
 
   useEffect(() => {
@@ -128,7 +127,22 @@ export default function AcademicPage() {
 
           <Heading id="cv-education">{r.education}</Heading>
           <div className="cv-grid three">
-            {d.education.map((edu) => <EduCard edu={edu} key={edu.title} />)}
+            {d.education.map((edu) => <EduCard edu={edu} defenseLabel={a.defense} key={edu.title} />)}
+          </div>
+
+          <Heading id="cv-courses">{a.courses}</Heading>
+          <div className="cv-grid two align-start">
+            {d.courseGroups.map((g) => (
+              <motion.article className="cv-card" key={g.title} {...inView}>
+                <h4>{g.title}</h4>
+                <div className="cv-card-org">{g.org}</div>
+                <ul className="cv-course-list">
+                  {g.items.map((c) => (
+                    <li key={c.name}>{c.name} {c.code && <span className="cv-course-code">{c.code}</span>}</li>
+                  ))}
+                </ul>
+              </motion.article>
+            ))}
           </div>
 
           <Heading id="cv-theses">{a.theses}</Heading>
@@ -136,13 +150,14 @@ export default function AcademicPage() {
             {theses.map(({ edu, parsed }) => (
               <motion.article className="cv-card cv-thesis-card" key={edu.title} {...inView}>
                 <div className="cv-card-top">
-                  <span className="cv-badge" style={{ backgroundColor: isOngoing(edu.date) ? '#F59E0B' : '#8B5CF6' }}>
-                    {isOngoing(edu.date) ? a.ongoing : a.completed}
+                  <span className="cv-badge" style={{ backgroundColor: edu.defense ? '#F59E0B' : '#8B5CF6' }}>
+                    {edu.defense ? a.ongoing : a.completed}
                   </span>
                   <span className="cv-date">{edu.date}</span>
                 </div>
                 <h4><GraduationCap size={18} className="cv-thesis-icon" /> {parsed.thesis}</h4>
                 <div className="cv-card-org">{edu.title} · {edu.company}</div>
+                {edu.defense && <div className="cv-defense">{a.defense}: <strong>{edu.defense}</strong></div>}
                 {edu.thesisUrl && (
                   <a className="cv-pub-action" href={`${BASE}${edu.thesisUrl}`} target="_blank" rel="noopener noreferrer">
                     <FileText size={14} /> {a.thesisPdf}
@@ -226,6 +241,18 @@ export default function AcademicPage() {
             ))}
           </div>
           <motion.a className="cv-pubs-more" href={`${BASE}career.html${lang === 'tr' ? '?lang=tr' : ''}`} {...inView}>{a.industryMore}</motion.a>
+
+          <Heading id="cv-references">{a.references}</Heading>
+          <div className="cv-grid three">
+            {d.references.map((x) => (
+              <motion.article className="cv-card cv-reference" key={x.email} {...inView}>
+                <h4>{x.name}</h4>
+                <div className="cv-card-org">{x.org}</div>
+                <p>{x.relation}</p>
+                <a href={`mailto:${x.email}`}>{x.email}</a>
+              </motion.article>
+            ))}
+          </div>
 
           <motion.div className="academic-cta" {...inView}>
             <a href={`${BASE}C_Balki_Gemirter_Academic_CV_${lang}.pdf`} download={`C_Balki_Gemirter_Academic_CV_${lang}.pdf`} className="btn btn-primary">

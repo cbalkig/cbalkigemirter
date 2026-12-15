@@ -91,7 +91,7 @@ export default function Resume({ lang }) {
         <Heading>{r.education}</Heading>
         <div className="cv-grid three">
           {d.education.map((edu) => (
-            <EduCard edu={edu} thesisLabel={r.thesis} thesisHref={`${academicUrl}#cv-theses`} key={edu.title} />
+            <EduCard edu={edu} defenseLabel={t[lang].academic.defense} thesisLabel={r.thesis} thesisHref={`${academicUrl}#cv-theses`} key={edu.title} />
           ))}
         </div>
         <Heading id="cv-publications">{r.pubs}</Heading>
