@@ -2,12 +2,12 @@ export const t = {
   tr: {
     home: {
       skip: "İçeriğe geç",
-      eyebrow: "CHIEF AI OFFICER · AR-GE LİDERİ · BİLGİSAYAR MÜHENDİSLİĞİ DOKTORU",
+      eyebrow: "CHIEF AI OFFICER · AR-GE LİDERİ · BİLGİSAYAR MÜHENDİSLİĞİ, PH.D.",
       status: "Akademik kadrolara ve üst düzey yapay zeka liderliği rollerine açık",
       titlePre: "", titleEm: "Yapay Zeka", titlePost: " ile İnovasyon ve Dönüşüme Liderlik.",
       ctaCareer: "Kariyer & Eğitim", ctaAcademic: "Akademik Profil", ctaContact: "İletişime geçin",
       facts: { years: "yıl Ar-Ge ve teknoloji liderliği", pubs: "hakemli yayın", projects: "TÜBİTAK, Teknopark ve AB destekli Ar-Ge projesi", gpa: "doktora not ortalaması, bölüm birincisi" },
-      portraitRole: "CAIO · Bilgisayar Mühendisliği Doktoru",
+      portraitRole: "CAIO · Bilgisayar Mühendisliği, Ph.D.",
       logos: "Kariyerimde görev aldığım kurumlar",
       aboutEyebrow: "Hakkımda",
       resultsEyebrow: "Öne Çıkan Sonuçlar",
@@ -38,7 +38,7 @@ export const t = {
       academicTrack: {
         kicker: "Akademik Kariyer",
         title: "Araştırma, yayın ve öğretim",
-        text: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktoru (Ph.D., Aralık 2026).",
+        text: "Bilgisayar Mühendisliği doktorası, Yeditepe Üniversitesi (Ph.D., Aralık 2026).",
         items: [
           "Doktora not ortalaması 4.00 / 4.00, bölüm birincisi",
           "6 hakemli yayın; ikisi SCIE Q2 dergide (MDPI Applied Sciences)",
@@ -52,11 +52,11 @@ export const t = {
       servicesCta: { title: "Projenizi konuşalım", text: "İhtiyacınıza uygun çalışma modelini birlikte belirleyelim.", btn: "İletişime geçin" },
       contactEyebrow: "İletişim",
       contactSubtitle: "Akademik kadrolar, üst düzey yapay zeka liderliği rolleri, araştırma iş birlikleri ve danışmanlık için doğrudan ulaşabilirsiniz.",
-      footerTagline: "Chief AI Officer · Ar-Ge Lideri · Bilgisayar Mühendisliği Doktoru",
+      footerTagline: "Chief AI Officer · Ar-Ge Lideri · Bilgisayar Mühendisliği, Ph.D.",
       menuOpen: "Menüyü aç", menuClose: "Menüyü kapat", navLabel: "Ana menü", footerNav: "Alt menü"
     },
     nav: { home: "ANA SAYFA", about: "HAKKIMDA", services: "HİZMETLERİM", resume: "KARİYER & EĞİTİM", academic: "AKADEMİK", contact: "İLETİŞİM" },
-    hero: { title: "Yapay Zeka ile İnovasyon ve Dönüşüme Liderlik.", subtitle: "CAIO, Ar-Ge lideri ve Bilgisayar Mühendisliği doktoru. 19 yılı aşkın tecrübeyle ileri düzey yapay zeka araştırmalarını ölçülebilir iş değerine dönüştürüyorum.", tags: ["Yapay Zeka Stratejisi", "LLM & NLP", "Sağlık Teknolojileri", "FinTech", "TÜBİTAK Ar-Ge"], btnAbout: "HAKKIMDA", btnServices: "HİZMETLERİM", btnResume: "KARİYER & EĞİTİM", btnContact: "İLETİŞİM" },
+    hero: { title: "Yapay Zeka ile İnovasyon ve Dönüşüme Liderlik.", subtitle: "Bilgisayar Mühendisliği alanında doktoralı CAIO ve Ar-Ge lideriyim. 19 yılı aşkın tecrübeyle ileri düzey yapay zeka araştırmalarını ölçülebilir iş değerine dönüştürüyorum.", tags: ["Yapay Zeka Stratejisi", "LLM & NLP", "Sağlık Teknolojileri", "FinTech", "TÜBİTAK Ar-Ge"], btnAbout: "HAKKIMDA", btnServices: "HİZMETLERİM", btnResume: "KARİYER & EĞİTİM", btnContact: "İLETİŞİM" },
     about: {
       expYears: "19+", expText: "YIL KURUMSAL\nTECRÜBE", phdLabel: "Doktora", phdText: "DERECESİ (PhD)\nYEDİTEPE ÜNİV.",
       title: "CAIO ve Ar\u2011Ge Liderliği",
@@ -70,7 +70,7 @@ export const t = {
     academic: {
       title: "Akademik Çalışmalar",
       subtitle: "Bilimsel yayınlar, tezler, hakemlikler ve akademik görevler.",
-      role: "Bilgisayar Mühendisliği Doktoru (Ph.D.) — Yeditepe Üniversitesi",
+      role: "Bilgisayar Mühendisliği, Ph.D. — Yeditepe Üniversitesi",
       profiles: "Akademik Profiller",
       teaching: "Öğretim Deneyimi",
       instructorLabel: "Ders Yürütücüsü",
@@ -80,11 +80,11 @@ export const t = {
       ongoing: "Devam Ediyor", completed: "Tamamlandı",
       abstract: "Özet", cite: "BibTeX", copied: "Kopyalandı!", thesisPdf: "Tez (PDF)",
       backHome: "Ana Sayfa", downloadCV: "Akademik CV İndir (PDF)",
-      cvRole: "Bilgisayar Mühendisliği Doktoru (Ph.D.)",
+      cvRole: "Bilgisayar Mühendisliği, Ph.D.",
       summary: "Araştırma Profili",
       interests: "Araştırma Alanları",
       interestList: "Makine Öğrenmesi, Derin Öğrenme, Bilgisayarlı Görü, Medikal Görüntü Analizi, Çok Modlu Öğrenme, Alan Uyarlama, Doğal Dil İşleme, Büyük Dil Modelleri",
-      pdfSummary: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktoru (Ph.D., Aralık 2026; 4.00/4.00, bölüm birincisi). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
+      pdfSummary: "Bilgisayar Mühendisliği doktorasını (Ph.D.) Yeditepe Üniversitesi'nde tamamladı (Aralık 2026; 4.00/4.00, bölüm birincisi). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
     },
     expertise: { title: "Uzmanlık Alanlarım" },
     services: { title: "Danışmanlık Hizmetleri", subtitle: "Fractional CAIO ve AI Strateji Danışmanı olarak işletmenizi geleceğe taşıyan özelleştirilmiş çözümler sunuyorum." },
