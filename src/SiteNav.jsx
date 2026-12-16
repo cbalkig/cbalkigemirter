@@ -40,7 +40,7 @@ export default function SiteNav({ lang, active, onToggleLang }) {
   return (
     <header className={`navbar ${isScrolled ? 'scrolled' : ''} ${open ? 'menu-open' : ''}`}>
       <div className="container navbar-container">
-        <a href={`${BASE}${langParam}`} className="brand" onClick={close}>C. Balkı <span>GEMİRTER</span></a>
+        <a href={`${BASE}${langParam}`} className="brand" onClick={close}>Dr. C. Balkı <span>GEMİRTER</span></a>
         <nav className={`nav-links ${open ? 'open' : ''}`} aria-label={L.home.navLabel}>
           {links.map((l) => (
             <a href={l.href} className={l.key === active ? 'active' : ''} aria-current={l.key === active ? 'page' : undefined} key={l.key} onClick={close}>{l.label.toLocaleLowerCase(lang)}</a>

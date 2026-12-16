@@ -4,7 +4,7 @@ import opentype from 'opentype.js';
 import { t } from './src/locales.js';
 import { PUBLICATIONS, ACADEMIC_PROFILES, findLogo, monogram, groupByCompany, tenure, splitBullets, parseEdu } from './src/cvData.js';
 
-const NAME = 'C. Balkı GEMİRTER';
+const NAME = 'Dr. C. Balkı GEMİRTER';
 const PORTRAIT = `data:image/jpeg;base64,${fs.readFileSync('public/images/portrait-pdf.jpg').toString('base64')}`;
 
 // Static fonts built by scripts/build-pdf-fonts.py: Chrome embeds variable web fonts as Type 3, which text extractors read poorly.

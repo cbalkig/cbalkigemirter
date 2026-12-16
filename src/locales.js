@@ -2,12 +2,12 @@ export const t = {
   tr: {
     home: {
       skip: "İçeriğe geç",
-      eyebrow: "CHIEF AI OFFICER · AR-GE LİDERİ · DOKTORA ADAYI",
+      eyebrow: "CHIEF AI OFFICER · AR-GE LİDERİ · BİLGİSAYAR MÜHENDİSLİĞİ DOKTORU",
       status: "Akademik kadrolara ve üst düzey yapay zeka liderliği rollerine açık",
       titlePre: "", titleEm: "Yapay Zeka", titlePost: " ile İnovasyon ve Dönüşüme Liderlik.",
       ctaCareer: "Kariyer & Eğitim", ctaAcademic: "Akademik Profil", ctaContact: "İletişime geçin",
       facts: { years: "yıl Ar-Ge ve teknoloji liderliği", pubs: "hakemli yayın", projects: "TÜBİTAK, Teknopark ve AB destekli Ar-Ge projesi", gpa: "doktora not ortalaması, bölüm birincisi" },
-      portraitRole: "CAIO · Doktora Adayı",
+      portraitRole: "CAIO · Bilgisayar Mühendisliği Doktoru",
       logos: "Kariyerimde görev aldığım kurumlar",
       aboutEyebrow: "Hakkımda",
       resultsEyebrow: "Öne Çıkan Sonuçlar",
@@ -38,7 +38,7 @@ export const t = {
       academicTrack: {
         kicker: "Akademik Kariyer",
         title: "Araştırma, yayın ve öğretim",
-        text: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora adayı; doktora savunması 25 Aralık 2026.",
+        text: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktoru (Ph.D., Aralık 2026).",
         items: [
           "Doktora not ortalaması 4.00 / 4.00, bölüm birincisi",
           "6 hakemli yayın; ikisi SCIE Q2 dergide (MDPI Applied Sciences)",
@@ -52,25 +52,25 @@ export const t = {
       servicesCta: { title: "Projenizi konuşalım", text: "İhtiyacınıza uygun çalışma modelini birlikte belirleyelim.", btn: "İletişime geçin" },
       contactEyebrow: "İletişim",
       contactSubtitle: "Akademik kadrolar, üst düzey yapay zeka liderliği rolleri, araştırma iş birlikleri ve danışmanlık için doğrudan ulaşabilirsiniz.",
-      footerTagline: "Chief AI Officer · Ar-Ge Lideri · Bilgisayar Mühendisliği Doktora Adayı",
+      footerTagline: "Chief AI Officer · Ar-Ge Lideri · Bilgisayar Mühendisliği Doktoru",
       menuOpen: "Menüyü aç", menuClose: "Menüyü kapat", navLabel: "Ana menü", footerNav: "Alt menü"
     },
     nav: { home: "ANA SAYFA", about: "HAKKIMDA", services: "HİZMETLERİM", resume: "KARİYER & EĞİTİM", academic: "AKADEMİK", contact: "İLETİŞİM" },
-    hero: { title: "Yapay Zeka ile İnovasyon ve Dönüşüme Liderlik.", subtitle: "CAIO, Ar-Ge lideri ve Bilgisayar Mühendisliği doktora adayı. 19 yılı aşkın tecrübeyle ileri düzey yapay zeka araştırmalarını ölçülebilir iş değerine dönüştürüyorum.", tags: ["Yapay Zeka Stratejisi", "LLM & NLP", "Sağlık Teknolojileri", "FinTech", "TÜBİTAK Ar-Ge"], btnAbout: "HAKKIMDA", btnServices: "HİZMETLERİM", btnResume: "KARİYER & EĞİTİM", btnContact: "İLETİŞİM" },
+    hero: { title: "Yapay Zeka ile İnovasyon ve Dönüşüme Liderlik.", subtitle: "CAIO, Ar-Ge lideri ve Bilgisayar Mühendisliği doktoru. 19 yılı aşkın tecrübeyle ileri düzey yapay zeka araştırmalarını ölçülebilir iş değerine dönüştürüyorum.", tags: ["Yapay Zeka Stratejisi", "LLM & NLP", "Sağlık Teknolojileri", "FinTech", "TÜBİTAK Ar-Ge"], btnAbout: "HAKKIMDA", btnServices: "HİZMETLERİM", btnResume: "KARİYER & EĞİTİM", btnContact: "İLETİŞİM" },
     about: {
-      expYears: "19+", expText: "YIL KURUMSAL\nTECRÜBE", phdLabel: "Doktora", phdText: "ADAYI (PhD)\nYEDİTEPE ÜNİV.",
+      expYears: "19+", expText: "YIL KURUMSAL\nTECRÜBE", phdLabel: "Doktora", phdText: "DERECESİ (PhD)\nYEDİTEPE ÜNİV.",
       title: "CAIO ve Ar\u2011Ge Liderliği",
-      p1: "Yeditepe Üniversitesi Bilgisayar Mühendisliği Bölümünde 4.00 not ortalamasıyla doktora tez aşamasındayım; kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahibim.",
+      p1: "Doktoramı Yeditepe Üniversitesi Bilgisayar Mühendisliği Bölümünde 4.00 not ortalamasıyla tamamladım; kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahibim.",
       p2: "TEB ve Nortel/Netaş'ta edindiğim güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarımla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurdum, TÜBİTAK projelerine ve LLM uygulamalarına liderlik ettim. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanım.",
-      pdfSummary: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora programında (Ph.D., 4.00) tez aşamasında olan C. Balkı GEMİRTER, kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahiptir. TEB ve Nortel/Netaş'ta edindiği güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarıyla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurmuş, TÜBİTAK projelerine ve LLM uygulamalarına liderlik etmiştir. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanlaşmıştır.",
-      f1Title: "Akademik ve Sektörel Sentez", f1Desc: "Küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı üzerine doktora araştırmaları yürütüyor, uluslararası bilimsel yayınlara imza atıyorum.",
+      pdfSummary: "Doktorasını Yeditepe Üniversitesi Bilgisayar Mühendisliği Bölümünde (Ph.D., 4.00) tamamlayan Dr. C. Balkı GEMİRTER, kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahiptir. TEB ve Nortel/Netaş'ta edindiği güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarıyla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurmuş, TÜBİTAK projelerine ve LLM uygulamalarına liderlik etmiştir. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanlaşmıştır.",
+      f1Title: "Akademik ve Sektörel Sentez", f1Desc: "Küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı üzerine doktoramı tamamladım; uluslararası bilimsel yayınlara imza atıyorum.",
       f2Title: "Yapay Zeka ve Ürün Dönüşümü", f2Desc: "Müşteri sadakati, dolandırıcılık tespiti ve sağlık asistanları gibi kritik süreçlerde ölçülebilir ticari değer üreten AI çözümleri.",
       f3Title: "TÜBİTAK & Ar-Ge Proje Süpervizörlüğü", f3Desc: "TÜBİTAK TEYDEB (1501, 1832) ve AB Horizon 2020 destekli büyük ölçekli Ar-Ge projelerini başarıyla yöneterek hibe ve teşvik süreçlerine liderlik ettim."
     },
     academic: {
       title: "Akademik Çalışmalar",
       subtitle: "Bilimsel yayınlar, tezler, hakemlikler ve akademik görevler.",
-      role: "Doktora Adayı, Bilgisayar Mühendisliği — Yeditepe Üniversitesi",
+      role: "Bilgisayar Mühendisliği Doktoru (Ph.D.) — Yeditepe Üniversitesi",
       profiles: "Akademik Profiller",
       teaching: "Öğretim Deneyimi",
       instructorLabel: "Ders Yürütücüsü",
@@ -80,11 +80,11 @@ export const t = {
       ongoing: "Devam Ediyor", completed: "Tamamlandı",
       abstract: "Özet", cite: "BibTeX", copied: "Kopyalandı!", thesisPdf: "Tez (PDF)",
       backHome: "Ana Sayfa", downloadCV: "Akademik CV İndir (PDF)",
-      cvRole: "Doktora Adayı, Bilgisayar Mühendisliği",
+      cvRole: "Bilgisayar Mühendisliği Doktoru (Ph.D.)",
       summary: "Araştırma Profili",
       interests: "Araştırma Alanları",
       interestList: "Makine Öğrenmesi, Derin Öğrenme, Bilgisayarlı Görü, Medikal Görüntü Analizi, Çok Modlu Öğrenme, Alan Uyarlama, Doğal Dil İşleme, Büyük Dil Modelleri",
-      pdfSummary: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora programında tez aşamasında (4.00/4.00, bölüm birincisi; doktora savunması: 25 Aralık 2026). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
+      pdfSummary: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktoru (Ph.D., Aralık 2026; 4.00/4.00, bölüm birincisi). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
     },
     expertise: { title: "Uzmanlık Alanlarım" },
     services: { title: "Danışmanlık Hizmetleri", subtitle: "Fractional CAIO ve AI Strateji Danışmanı olarak işletmenizi geleceğe taşıyan özelleştirilmiş çözümler sunuyorum." },
@@ -121,7 +121,7 @@ export const t = {
           title: "Girişim ve Dönüşüm Liderliği", period: "2021 – Günümüz",
           desc: "Doktora araştırmaları ve üniversitedeki öğretim görevleri ile eş zamanlı yürütülen, derin teknoloji girişimlerinde yapay zeka stratejisi ve ürün mimarisi kurulumları.",
           items: [
-            { date: "Eyl 2021 - Günümüz", title: "Doktora Adayı · Öğretim Asistanı ve Misafir Öğretim Görevlisi", company: "Yeditepe Üniversitesi", academic: true, desc: "Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerine doktora araştırması (doktora savunması: 25 Aralık 2026). Yapay Zeka (CSE 462), Makine Öğrenmesi (CSE 585) ve Derin Öğrenme (CSE 588) derslerinde öğretim asistanlığı; bu derslerin dönem projelerinin ve ödevlerinin tasarımı ve notlandırması; üniversite geneli AI 401 dersinde ve HSE University'de (Moskova) misafir dersler." },
+            { date: "Eyl 2021 - Günümüz", title: "Doktora Araştırmacısı · Öğretim Asistanı ve Misafir Öğretim Görevlisi", company: "Yeditepe Üniversitesi", academic: true, desc: "Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerine doktora araştırması. Yapay Zeka (CSE 462), Makine Öğrenmesi (CSE 585) ve Derin Öğrenme (CSE 588) derslerinde öğretim asistanlığı; bu derslerin dönem projelerinin ve ödevlerinin tasarımı ve notlandırması; üniversite geneli AI 401 dersinde ve HSE University'de (Moskova) misafir dersler." },
             { date: "Oca 2026 - Nis 2026", title: "Yapay Zeka Direktörü", company: "CEIBA HEALTH", desc: "Yeni nesil sağlık çözümleri için yapay zeka ve Ar-Ge stratejisinin liderliği; TÜBİTAK 1501 ve 1832 projelerinin alınması ve yönetimi. YOLO tabanlı gerçek zamanlı düşme riski tespiti (>%90 doğruluk, <10 sn uyarı), LLM ile otomatik SOAP notu üreten \"AI Companion\" ve EKG ritim analizi için DSP tabanlı şerit analiz sisteminin mimarisi." },
             { date: "May 2025 - Tem 2025", title: "Chief AI Officer (CAIO)", company: "Bayegan", desc: "Emtia ticareti şirketinde yapay zeka yol haritasının iş hedefleriyle uyumlu şekilde oluşturulması; öngörüsel analitik ve risk yönetimi odaklı çözümlerin liderliği. Otomatik ticaret sistemleri için model eğitimi ve optimizasyonu; ticaret masaları ve yazılım ekipleriyle yapay zekanın iş akışlarına entegrasyonu." },
             { date: "Eyl 2024 - Oca 2025", title: "VP of Artificial Intelligence", company: "Agada Tech", desc: "Yapay zeka tabanlı müşteri segmentasyon modelleri ve yüksek hacimli e-ticaret ortamı için gerçek zamanlı sonraki sipariş tahmin sistemlerinin yönetimi. Müşteri sadakatini artıran ileri AI yöntemlerinin hayata geçirilmesi." },
@@ -143,7 +143,7 @@ export const t = {
         }
       ],
       education: [
-        { date: "2020 - Ocak 2027", title: "Doktora (Ph.D.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", defense: "25 Aralık 2026", advisors: "Danışman: Doç. Dr. Dionysis Goularas · Eş danışman: Prof. Dr. E. Erkan Korkmaz", desc: "Not Ortalaması: 4.00/4.00 (Birincilik, Tam Burslu). Tez: Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı." },
+        { date: "2020 - Aralık 2026", title: "Doktora (Ph.D.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", advisors: "Danışman: Doç. Dr. Dionysis Goularas · Eş danışman: Prof. Dr. E. Erkan Korkmaz", desc: "Not Ortalaması: 4.00/4.00 (Birincilik, Tam Burslu). Tez: Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı." },
         { date: "2018 - 2020", title: "Yüksek Lisans (M.Sc.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", desc: "Not Ortalaması: 3.86/4.00 (Birincilik). Tez: Derin Öğrenme Ağlarına (BERT) Dayalı Türkçe Soru Cevaplama Sistemi.", advisors: "Danışman: Doç. Dr. Dionysis Goularas", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
         { date: "2002 - 2007", title: "Lisans (B.Sc.) - Bilgisayar Mühendisliği", company: "Ege Üniversitesi", desc: "Not Ortalaması: 3.34/4.00 (Dördüncülük). Bilgisayar mühendisliği temel disiplinleri ve yazılım mimarisi eğitimi." }
       ],
@@ -213,12 +213,12 @@ export const t = {
   en: {
     home: {
       skip: "Skip to content",
-      eyebrow: "Chief AI Officer · R&D Leader · Ph.D. Candidate",
+      eyebrow: "Chief AI Officer · R&D Leader · Ph.D. in Computer Engineering",
       status: "Open to faculty positions and senior AI leadership roles",
       titlePre: "Leading Innovation and Transformation through ", titleEm: "AI", titlePost: ".",
       ctaCareer: "Resume & Education", ctaAcademic: "Academic Profile", ctaContact: "Get in touch",
       facts: { years: "years of R&D and technology leadership", pubs: "peer-reviewed publications", projects: "R&D projects backed by TÜBİTAK, technoparks and the EU", gpa: "Ph.D. GPA, ranked 1st" },
-      portraitRole: "CAIO · Ph.D. Candidate",
+      portraitRole: "CAIO · Ph.D. in Computer Engineering",
       logos: "Organizations I have worked with",
       aboutEyebrow: "About",
       resultsEyebrow: "Selected Results",
@@ -249,7 +249,7 @@ export const t = {
       academicTrack: {
         kicker: "Academic Career",
         title: "Research, publications and teaching",
-        text: "Ph.D. candidate in Computer Engineering at Yeditepe University; thesis defense on 25 December 2026.",
+        text: "Ph.D. in Computer Engineering from Yeditepe University (December 2026).",
         items: [
           "Ph.D. GPA 4.00 / 4.00, ranked 1st",
           "6 peer-reviewed publications, two in SCIE Q2 journals (MDPI Applied Sciences)",
@@ -263,25 +263,25 @@ export const t = {
       servicesCta: { title: "Let's talk about your project", text: "We can define the engagement model that fits your needs together.", btn: "Get in touch" },
       contactEyebrow: "Contact",
       contactSubtitle: "Reach out directly about faculty positions, senior AI leadership roles, research collaborations or consulting.",
-      footerTagline: "Chief AI Officer · R&D Leader · Ph.D. Candidate in Computer Engineering",
+      footerTagline: "Chief AI Officer · R&D Leader · Ph.D. in Computer Engineering",
       menuOpen: "Open menu", menuClose: "Close menu", navLabel: "Main menu", footerNav: "Footer menu"
     },
     nav: { home: "HOME", about: "ABOUT", services: "SERVICES", resume: "RESUME", academic: "ACADEMIC", contact: "CONTACT" },
-    hero: { title: "Leading Innovation and Transformation through AI.", subtitle: "Chief AI Officer (CAIO), R&D leader and Ph.D. candidate in Computer Engineering, turning advanced AI research into measurable business value with 19+ years of experience.", tags: ["AI Strategy", "LLM & NLP", "HealthTech", "FinTech", "TÜBİTAK R&D"], btnAbout: "ABOUT ME", btnServices: "SERVICES", btnResume: "RESUME", btnContact: "CONTACT" },
+    hero: { title: "Leading Innovation and Transformation through AI.", subtitle: "Chief AI Officer (CAIO) and R&D leader with a Ph.D. in Computer Engineering, turning advanced AI research into measurable business value with 19+ years of experience.", tags: ["AI Strategy", "LLM & NLP", "HealthTech", "FinTech", "TÜBİTAK R&D"], btnAbout: "ABOUT ME", btnServices: "SERVICES", btnResume: "RESUME", btnContact: "CONTACT" },
     about: {
-      expYears: "19+", expText: "YEARS IN\nINDUSTRY", phdLabel: "Ph.D.", phdText: "CANDIDATE\nYEDITEPE UNIV.",
+      expYears: "19+", expText: "YEARS IN\nINDUSTRY", phdLabel: "Ph.D.", phdText: "DEGREE\nYEDITEPE UNIV.",
       title: "Chief AI Officer (CAIO) & R&D Leadership",
-      p1: "I am a Ph.D. candidate in Computer Engineering at Yeditepe University with a 4.00 GPA, combining over 19 years of enterprise R&D leadership with hands-on deep-tech entrepreneurship.",
+      p1: "I hold a Ph.D. in Computer Engineering from Yeditepe University (4.00 GPA), combining over 19 years of enterprise R&D leadership with hands-on deep-tech entrepreneurship.",
       p2: "Building on a long-term engineering and R&D foundation at TEB and Nortel/Netaş, I have concurrently driven 0-to-1 AI product architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups including CEIBA Health, Bayegan, Agada Tech, and Vivoo, alongside my doctoral research. I specialize in translating complex AI research into scalable products and measurable business value across healthcare, finance, and commodity trading.",
-      pdfSummary: "Ph.D. candidate in Computer Engineering at Yeditepe University (4.00 GPA) with 19+ years of enterprise R&D leadership and deep-tech entrepreneurship experience. Built upon a strong corporate engineering foundation at TEB and Nortel/Netaş, with concurrent leadership in 0-to-1 AI architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups (CEIBA Health, Bayegan, Agada Tech, Vivoo). Specialized in transforming advanced AI research into scalable products and measurable business value in healthcare, finance, and commodity trading.",
-      f1Title: "Academic & Industrial Synthesis", f1Desc: "Conducting doctoral research on incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data, publishing in international scientific journals.",
+      pdfSummary: "Ph.D. in Computer Engineering from Yeditepe University (4.00 GPA) with 19+ years of enterprise R&D leadership and deep-tech entrepreneurship experience. Built upon a strong corporate engineering foundation at TEB and Nortel/Netaş, with concurrent leadership in 0-to-1 AI architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups (CEIBA Health, Bayegan, Agada Tech, Vivoo). Specialized in transforming advanced AI research into scalable products and measurable business value in healthcare, finance, and commodity trading.",
+      f1Title: "Academic & Industrial Synthesis", f1Desc: "Completed doctoral research on incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data, with publications in international scientific journals.",
       f2Title: "AI & Product Transformation", f2Desc: "Delivering AI solutions that generate measurable commercial value in critical processes like customer loyalty, fraud detection, and virtual health assistants.",
       f3Title: "TÜBİTAK & R&D Project Supervision", f3Desc: "Successfully managed large-scale R&D projects supported by TÜBİTAK TEYDEB (1501, 1832) and EU Horizon 2020, leading grant and incentive operations."
     },
     academic: {
       title: "Academic Work",
       subtitle: "Scientific publications, theses, peer review and academic service.",
-      role: "Ph.D. Candidate in Computer Engineering — Yeditepe University",
+      role: "Ph.D. in Computer Engineering — Yeditepe University",
       profiles: "Academic Profiles",
       teaching: "Teaching Experience",
       instructorLabel: "Course Instructor",
@@ -291,11 +291,11 @@ export const t = {
       ongoing: "In Progress", completed: "Completed",
       abstract: "Abstract", cite: "BibTeX", copied: "Copied!", thesisPdf: "Thesis (PDF)",
       backHome: "Home", downloadCV: "Download Academic CV (PDF)",
-      cvRole: "Ph.D. Candidate in Computer Engineering",
+      cvRole: "Ph.D. in Computer Engineering",
       summary: "Research Profile",
       interests: "Research Interests",
       interestList: "Machine Learning, Deep Learning, Computer Vision, Medical Image Analysis, Multimodal Learning, Domain Adaptation, Natural Language Processing, Large Language Models",
-      pdfSummary: "Ph.D. candidate in Computer Engineering at Yeditepe University (GPA 4.00/4.00, ranked 1st; thesis defense: 25 December 2026). Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data. Author of peer-reviewed publications in SCIE-indexed journals (MDPI Applied Sciences) and IEEE conferences; reviewer for the Turkish Journal of Electrical Engineering & Computer Sciences and the European Journal of Radiology. Guest lecturer at HSE University (Moscow) and for Yeditepe's university-wide multidisciplinary AI 401 course; teaching assistant for Artificial Intelligence, Machine Learning, Deep Learning, and Algorithm Analysis courses. 19+ years of industry R&D leadership supervising TÜBİTAK- and EU-funded projects."
+      pdfSummary: "Ph.D. in Computer Engineering from Yeditepe University (December 2026; GPA 4.00/4.00, ranked 1st). Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data. Author of peer-reviewed publications in SCIE-indexed journals (MDPI Applied Sciences) and IEEE conferences; reviewer for the Turkish Journal of Electrical Engineering & Computer Sciences and the European Journal of Radiology. Guest lecturer at HSE University (Moscow) and for Yeditepe's university-wide multidisciplinary AI 401 course; teaching assistant for Artificial Intelligence, Machine Learning, Deep Learning, and Algorithm Analysis courses. 19+ years of industry R&D leadership supervising TÜBİTAK- and EU-funded projects."
     },
     expertise: { title: "Areas of Expertise" },
     services: { title: "Consulting Services", subtitle: "Providing customized solutions as a Fractional CAIO and AI Strategy Consultant to propel your business into the future." },
@@ -332,7 +332,7 @@ export const t = {
           title: "Startup & Transformation Leadership", period: "2021 – Present",
           desc: "AI strategy and product architecture build-outs at deep-tech startups, carried out concurrently with doctoral research and university teaching.",
           items: [
-            { date: "Sep 2021 - Present", title: "Ph.D. Candidate · Teaching Assistant & Guest Lecturer", company: "Yeditepe University", academic: true, desc: "Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data (thesis defense: 25 December 2026). Teaching assistant for Artificial Intelligence (CSE 462), Machine Learning (CSE 585) and Deep Learning (CSE 588); designs and grades the term projects and assignments of these courses; guest lecturer for the university-wide AI 401 course and at HSE University (Moscow)." },
+            { date: "Sep 2021 - Present", title: "Doctoral Researcher · Teaching Assistant & Guest Lecturer", company: "Yeditepe University", academic: true, desc: "Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data. Teaching assistant for Artificial Intelligence (CSE 462), Machine Learning (CSE 585) and Deep Learning (CSE 588); designs and grades the term projects and assignments of these courses; guest lecturer for the university-wide AI 401 course and at HSE University (Moscow)." },
             { date: "Jan 2026 - Apr 2026", title: "Director of Artificial Intelligence", company: "CEIBA HEALTH", desc: "Led AI and R&D strategy for next-generation healthcare solutions; secured and managed TÜBİTAK 1501 and 1832 projects. Directed YOLO-based real-time fall risk detection (>90% accuracy, <10s alert latency) and architected both the LLM-powered \"AI Companion\" for automated SOAP notes and a DSP-based strip analysis system for ECG rhythm analysis." },
             { date: "May 2025 - Jul 2025", title: "Chief AI Officer (CAIO)", company: "Bayegan", desc: "Spearheaded the AI roadmap of a commodity trading company, aligning it with business objectives to enhance predictive analytics and risk management. Directed model training and optimization for automated trading systems; fostered collaboration with trading desks and software engineers to integrate AI into workflows." },
             { date: "Sep 2024 - Jan 2025", title: "VP of Artificial Intelligence", company: "Agada Tech", desc: "Spearheaded AI-driven customer segmentation models and oversaw real-time next-order prediction systems for high-volume e-commerce. Pioneered advanced AI methodologies to enhance customer loyalty strategies." },
@@ -354,7 +354,7 @@ export const t = {
         }
       ],
       education: [
-        { date: "2020 - Jan 2027", title: "Ph.D. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", defense: "25 December 2026", advisors: "Advisor: Assoc. Prof. Dr. Dionysis Goularas · Co-advisor: Prof. Dr. E. Erkan Korkmaz", desc: "GPA: 4.00/4.00 (Ranked 1st, Full Scholarship). Thesis: Incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data." },
+        { date: "2020 - Dec 2026", title: "Ph.D. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", advisors: "Advisor: Assoc. Prof. Dr. Dionysis Goularas · Co-advisor: Prof. Dr. E. Erkan Korkmaz", desc: "GPA: 4.00/4.00 (Ranked 1st, Full Scholarship). Thesis: Incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data." },
         { date: "2018 - 2020", title: "M.Sc. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", desc: "GPA: 3.86/4.00 (Ranked 1st). Thesis: A Turkish Question Answering System Based on Deep Learning Networks (BERT).", advisors: "Advisor: Assoc. Prof. Dr. Dionysis Goularas", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
         { date: "2002 - 2007", title: "B.Sc. - Computer Engineering", company: "Ege University", desc: "GPA: 3.34/4.00 (Ranked 4th). Education in core computer engineering disciplines and software architecture." }
       ],

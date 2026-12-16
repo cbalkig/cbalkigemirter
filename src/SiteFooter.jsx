@@ -21,7 +21,7 @@ export default function SiteFooter({ lang }) {
       <div className="container">
         <div className="footer-top">
           <div className="footer-brand">
-            <span className="brand">C. Balkı <span>GEMİRTER</span></span>
+            <span className="brand">Dr. C. Balkı <span>GEMİRTER</span></span>
             <span className="tagline">{L.home.footerTagline}</span>
           </div>
           <nav className="footer-nav" aria-label={L.home.footerNav}>
@@ -29,7 +29,7 @@ export default function SiteFooter({ lang }) {
           </nav>
         </div>
         <div className="footer-bottom">
-          <span>&copy; {new Date().getFullYear()} C. Balkı GEMİRTER. {L.footer.rights}</span>
+          <span>&copy; {new Date().getFullYear()} Dr. C. Balkı GEMİRTER. {L.footer.rights}</span>
           <div className="footer-profiles">
             {ACADEMIC_PROFILES.filter((p) => p.url && p.icon).map((p) => (
               <a href={p.url} key={p.name} target="_blank" rel="noopener noreferrer" aria-label={p.name} title={p.name}>
