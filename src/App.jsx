@@ -95,8 +95,8 @@ function App() {
   useEffect(() => {
     document.documentElement.lang = lang;
     document.title = lang === 'tr'
-      ? 'Dr. C. Balkı GEMİRTER | CAIO & Ar-Ge Lideri'
-      : 'Dr. C. Balkı GEMİRTER | Chief AI Officer (CAIO)';
+      ? 'Dr. Cavide Balkı GEMİRTER | CAIO & Ar-Ge Lideri'
+      : 'Dr. Cavide Balkı GEMİRTER | Chief AI Officer (CAIO)';
   }, [lang]);
 
   const toggleLanguage = () => {
@@ -171,10 +171,10 @@ function App() {
               transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
             >
               <div className="portrait-frame">
-                <img src={`${BASE}images/portrait-hero.jpg`} alt="Dr. C. Balkı GEMİRTER" width="900" height="900" fetchPriority="high" />
+                <img src={`${BASE}images/portrait-hero.jpg`} alt="Dr. Cavide Balkı GEMİRTER" width="900" height="900" fetchPriority="high" />
               </div>
               <div className="portrait-caption">
-                <strong>Dr. C. Balkı GEMİRTER</strong>
+                <strong>Dr. Cavide Balkı GEMİRTER</strong>
                 <span>{h.portraitRole}</span>
               </div>
             </motion.div>

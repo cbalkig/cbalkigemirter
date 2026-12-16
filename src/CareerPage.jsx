@@ -19,7 +19,7 @@ export default function CareerPage() {
 
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.title = lang === 'tr' ? 'Dr. C. Balkı GEMİRTER | Kariyer & Eğitim' : 'Dr. C. Balkı GEMİRTER | Resume & Education';
+    document.title = lang === 'tr' ? 'Dr. Cavide Balkı GEMİRTER | Kariyer & Eğitim' : 'Dr. Cavide Balkı GEMİRTER | Resume & Education';
   }, [lang]);
 
   const toggleLanguage = () => {

@@ -71,7 +71,7 @@ export default function AcademicPage() {
 
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.title = lang === 'tr' ? 'Dr. C. Balkı GEMİRTER | Akademik' : 'Dr. C. Balkı GEMİRTER | Academic';
+    document.title = lang === 'tr' ? 'Dr. Cavide Balkı GEMİRTER | Akademik' : 'Dr. Cavide Balkı GEMİRTER | Academic';
   }, [lang]);
 
   const toggleLanguage = () => {
