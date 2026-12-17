@@ -2,12 +2,12 @@ export const t = {
   tr: {
     home: {
       skip: "İçeriğe geç",
-      eyebrow: "CHIEF AI OFFICER · AR-GE LİDERİ · BİLGİSAYAR MÜHENDİSLİĞİ, PH.D.",
+      eyebrow: "CHIEF AI OFFICER · AR-GE LİDERİ · DOKTORALI BİLGİSAYAR MÜHENDİSİ",
       status: "Akademik kadrolara ve üst düzey yapay zeka liderliği rollerine açık",
       titlePre: "", titleEm: "Yapay Zeka", titlePost: " ile İnovasyon ve Dönüşüme Liderlik.",
       ctaCareer: "Kariyer & Eğitim", ctaAcademic: "Akademik Profil", ctaContact: "İletişime geçin",
       facts: { years: "yıl Ar-Ge ve teknoloji liderliği", pubs: "hakemli yayın", projects: "TÜBİTAK, Teknopark ve AB destekli Ar-Ge projesi", gpa: "doktora not ortalaması, bölüm birincisi" },
-      portraitRole: "CAIO · Bilgisayar Mühendisliği, Ph.D.",
+      portraitRole: "CAIO · Doktoralı Bilgisayar Mühendisi",
       logos: "Kariyerimde görev aldığım kurumlar",
       aboutEyebrow: "Hakkımda",
       resultsEyebrow: "Öne Çıkan Sonuçlar",
@@ -52,7 +52,7 @@ export const t = {
       servicesCta: { title: "Projenizi konuşalım", text: "İhtiyacınıza uygun çalışma modelini birlikte belirleyelim.", btn: "İletişime geçin" },
       contactEyebrow: "İletişim",
       contactSubtitle: "Akademik kadrolar, üst düzey yapay zeka liderliği rolleri, araştırma iş birlikleri ve danışmanlık için doğrudan ulaşabilirsiniz.",
-      footerTagline: "Chief AI Officer · Ar-Ge Lideri · Bilgisayar Mühendisliği, Ph.D.",
+      footerTagline: "Chief AI Officer · Ar-Ge Lideri · Doktoralı Bilgisayar Mühendisi",
       menuOpen: "Menüyü aç", menuClose: "Menüyü kapat", navLabel: "Ana menü", footerNav: "Alt menü"
     },
     nav: { home: "ANA SAYFA", about: "HAKKIMDA", services: "HİZMETLERİM", resume: "KARİYER & EĞİTİM", academic: "AKADEMİK", contact: "İLETİŞİM" },
@@ -60,9 +60,9 @@ export const t = {
     about: {
       expYears: "19+", expText: "YIL KURUMSAL\nTECRÜBE", phdLabel: "Doktora", phdText: "DERECESİ (PhD)\nYEDİTEPE ÜNİV.",
       title: "CAIO ve Ar\u2011Ge Liderliği",
-      p1: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora programından 4.00 not ortalamasıyla mezunum; kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahibim.",
+      p1: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora programından 4.00/4.00 not ortalamasıyla, bölüm birincisi olarak mezun oldum. Kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın deneyime sahibim.",
       p2: "TEB ve Nortel/Netaş'ta edindiğim güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarımla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurdum, TÜBİTAK projelerine ve LLM uygulamalarına liderlik ettim. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanım.",
-      pdfSummary: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora (Ph.D.) programından 4.00 not ortalamasıyla mezun olan Dr. Cavide Balkı GEMİRTER, kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahiptir. TEB ve Nortel/Netaş'ta edindiği güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarıyla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurmuş, TÜBİTAK projelerine ve LLM uygulamalarına liderlik etmiştir. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanlaşmıştır.",
+      pdfSummary: "Dr. Cavide Balkı GEMİRTER, kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın deneyime sahip bir yapay zeka lideridir. Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora (Ph.D.) programından 4.00/4.00 not ortalamasıyla, bölüm birincisi olarak mezun olmuştur. TEB ve Nortel/Netaş'ta edindiği güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarıyla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurmuş, TÜBİTAK projelerine ve LLM uygulamalarına liderlik etmiştir. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanlaşmıştır.",
       f1Title: "Akademik ve Sektörel Sentez", f1Desc: "Küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı üzerine doktoramı tamamladım; uluslararası bilimsel yayınlara imza atıyorum.",
       f2Title: "Yapay Zeka ve Ürün Dönüşümü", f2Desc: "Müşteri sadakati, dolandırıcılık tespiti ve sağlık asistanları gibi kritik süreçlerde ölçülebilir ticari değer üreten AI çözümleri.",
       f3Title: "TÜBİTAK & Ar-Ge Proje Süpervizörlüğü", f3Desc: "TÜBİTAK TEYDEB (1501, 1832) ve AB Horizon 2020 destekli büyük ölçekli Ar-Ge projelerini başarıyla yöneterek hibe ve teşvik süreçlerine liderlik ettim."
@@ -70,7 +70,7 @@ export const t = {
     academic: {
       title: "Akademik Çalışmalar",
       subtitle: "Bilimsel yayınlar, tezler, hakemlikler ve akademik görevler.",
-      role: "Bilgisayar Mühendisliği, Ph.D. — Yeditepe Üniversitesi",
+      role: "Bilgisayar Mühendisliği Doktorası (Ph.D.) — Yeditepe Üniversitesi",
       profiles: "Akademik Profiller",
       teaching: "Öğretim Deneyimi",
       instructorLabel: "Ders Yürütücüsü",
@@ -80,7 +80,7 @@ export const t = {
       ongoing: "Devam Ediyor", completed: "Tamamlandı",
       abstract: "Özet", cite: "BibTeX", copied: "Kopyalandı!", thesisPdf: "Tez (PDF)",
       backHome: "Ana Sayfa", downloadCV: "Akademik CV İndir (PDF)",
-      cvRole: "Bilgisayar Mühendisliği, Ph.D.",
+      cvRole: "Bilgisayar Mühendisliği Doktorası (Ph.D.)",
       summary: "Araştırma Profili",
       interests: "Araştırma Alanları",
       interestList: "Makine Öğrenmesi, Derin Öğrenme, Bilgisayarlı Görü, Medikal Görüntü Analizi, Çok Modlu Öğrenme, Alan Uyarlama, Doğal Dil İşleme, Büyük Dil Modelleri",
@@ -271,9 +271,9 @@ export const t = {
     about: {
       expYears: "19+", expText: "YEARS IN\nINDUSTRY", phdLabel: "Ph.D.", phdText: "DEGREE\nYEDITEPE UNIV.",
       title: "Chief AI Officer (CAIO) & R&D Leadership",
-      p1: "I graduated from Yeditepe University with a Ph.D. in Computer Engineering (4.00 GPA) and combine over 19 years of enterprise R&D leadership with hands-on deep-tech entrepreneurship.",
+      p1: "I am a Ph.D. graduate in Computer Engineering (Yeditepe University, 4.00 GPA, ranked 1st) with over 19 years of experience in enterprise R&D leadership and deep-tech entrepreneurship.",
       p2: "Building on a long-term engineering and R&D foundation at TEB and Nortel/Netaş, I have concurrently driven 0-to-1 AI product architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups including CEIBA Health, Bayegan, Agada Tech, and Vivoo, alongside my doctoral research. I specialize in translating complex AI research into scalable products and measurable business value across healthcare, finance, and commodity trading.",
-      pdfSummary: "Ph.D. graduate in Computer Engineering from Yeditepe University (4.00 GPA) with 19+ years of enterprise R&D leadership and deep-tech entrepreneurship experience. Built upon a strong corporate engineering foundation at TEB and Nortel/Netaş, with concurrent leadership in 0-to-1 AI architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups (CEIBA Health, Bayegan, Agada Tech, Vivoo). Specialized in transforming advanced AI research into scalable products and measurable business value in healthcare, finance, and commodity trading.",
+      pdfSummary: "AI leader with 19+ years of experience in enterprise R&D leadership and deep-tech entrepreneurship. Ph.D. graduate in Computer Engineering from Yeditepe University (4.00/4.00 GPA, ranked 1st). Built upon a strong corporate engineering foundation at TEB and Nortel/Netaş, with concurrent leadership in 0-to-1 AI architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups (CEIBA Health, Bayegan, Agada Tech, Vivoo). Specialized in transforming advanced AI research into scalable products and measurable business value in healthcare, finance, and commodity trading.",
       f1Title: "Academic & Industrial Synthesis", f1Desc: "Completed doctoral research on incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data, with publications in international scientific journals.",
       f2Title: "AI & Product Transformation", f2Desc: "Delivering AI solutions that generate measurable commercial value in critical processes like customer loyalty, fraud detection, and virtual health assistants.",
       f3Title: "TÜBİTAK & R&D Project Supervision", f3Desc: "Successfully managed large-scale R&D projects supported by TÜBİTAK TEYDEB (1501, 1832) and EU Horizon 2020, leading grant and incentive operations."
