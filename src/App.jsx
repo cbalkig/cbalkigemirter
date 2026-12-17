@@ -110,7 +110,7 @@ function App() {
   const L = t[lang];
   const h = L.home;
   const d = L.data;
-  const langParam = lang === 'tr' ? '?lang=tr' : '';
+  const langParam = `?lang=${lang}`;
   const careerUrl = `${BASE}career.html${langParam}`;
   const academicUrl = `${BASE}academic.html${langParam}`;
   const emailAddress = 'cavide.balki@gmail.com';

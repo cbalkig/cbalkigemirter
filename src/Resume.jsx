@@ -22,7 +22,7 @@ export default function Resume({ lang }) {
   const featuredCerts = certList.filter((c) => c.featured);
   const otherCerts = certList.filter((c) => !c.featured);
   const BASE = import.meta.env.BASE_URL;
-  const academicUrl = `${BASE}academic.html${lang === 'tr' ? '?lang=tr' : ''}`;
+  const academicUrl = `${BASE}academic.html?lang=${lang}`;
   const stats = [
     [L.about.expYears, r.stats.years, '#cv-experience'],
     [PUBLICATIONS.length, r.stats.pubs, '#cv-publications'],

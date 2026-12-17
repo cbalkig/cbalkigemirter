@@ -27,7 +27,8 @@ export default function SiteNav({ lang, active, onToggleLang }) {
   }, [open]);
 
   const L = t[lang];
-  const langParam = lang === 'tr' ? '?lang=tr' : '';
+  // Always explicit: without it a Turkish browser falls back to TR after the visitor has picked EN.
+  const langParam = `?lang=${lang}`;
   const onHome = active === 'home' || active === 'services' || active === 'contact';
   const links = [
     { label: L.nav.home, href: onHome ? '#home' : `${BASE}${langParam}`, key: 'home' },

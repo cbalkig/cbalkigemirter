@@ -265,7 +265,7 @@ export default function AcademicPage() {
               </motion.article>
             ))}
           </div>
-          <motion.a className="cv-pubs-more" href={`${BASE}career.html${lang === 'tr' ? '?lang=tr' : ''}`} {...inView}>{a.industryMore}</motion.a>
+          <motion.a className="cv-pubs-more" href={`${BASE}career.html?lang=${lang}`} {...inView}>{a.industryMore}</motion.a>
 
           <motion.div className="academic-cta" {...inView}>
             <a href={`${BASE}C_Balki_Gemirter_Academic_CV_${lang}.pdf`} download={`C_Balki_Gemirter_Academic_CV_${lang}.pdf`} className="btn btn-primary">

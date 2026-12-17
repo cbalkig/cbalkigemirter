@@ -6,7 +6,7 @@ const BASE = import.meta.env.BASE_URL;
 // Shared footer: brand, page links, profile links.
 export default function SiteFooter({ lang }) {
   const L = t[lang];
-  const langParam = lang === 'tr' ? '?lang=tr' : '';
+  const langParam = `?lang=${lang}`;
   const links = [
     { label: L.nav.home, href: `${BASE}${langParam}` },
     { label: L.nav.resume, href: `${BASE}career.html${langParam}` },
