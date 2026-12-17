@@ -38,7 +38,7 @@ export const t = {
       academicTrack: {
         kicker: "Akademik Kariyer",
         title: "Araştırma, yayın ve öğretim",
-        text: "Bilgisayar Mühendisliği doktorası, Yeditepe Üniversitesi (Ph.D., Aralık 2026).",
+        text: "Bilgisayar Mühendisliği doktorası, Yeditepe Üniversitesi (Ph.D., 2026).",
         items: [
           "Doktora not ortalaması 4.00 / 4.00, bölüm birincisi",
           "6 hakemli yayın; ikisi SCIE Q2 dergide (MDPI Applied Sciences)",
@@ -84,7 +84,7 @@ export const t = {
       summary: "Araştırma Profili",
       interests: "Araştırma Alanları",
       interestList: "Makine Öğrenmesi, Derin Öğrenme, Bilgisayarlı Görü, Medikal Görüntü Analizi, Çok Modlu Öğrenme, Alan Uyarlama, Doğal Dil İşleme, Büyük Dil Modelleri",
-      pdfSummary: "Bilgisayar Mühendisliği doktorasını (Ph.D.) Yeditepe Üniversitesi'nde tamamladı (Aralık 2026; 4.00/4.00, bölüm birincisi). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
+      pdfSummary: "Bilgisayar Mühendisliği doktorasını (Ph.D.) Yeditepe Üniversitesi'nde tamamladı (2026; 4.00/4.00, bölüm birincisi). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
     },
     expertise: { title: "Uzmanlık Alanlarım" },
     services: { title: "Danışmanlık Hizmetleri", subtitle: "Fractional CAIO ve AI Strateji Danışmanı olarak işletmenizi geleceğe taşıyan özelleştirilmiş çözümler sunuyorum." },
@@ -143,7 +143,7 @@ export const t = {
         }
       ],
       education: [
-        { date: "2020 - Aralık 2026", title: "Doktora (Ph.D.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", advisors: "Danışman: Doç. Dr. Dionysis Goularas · Eş danışman: Prof. Dr. E. Erkan Korkmaz", desc: "Not Ortalaması: 4.00/4.00 (Birincilik, Tam Burslu). Tez: Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı." },
+        { date: "2020 - 2026", title: "Doktora (Ph.D.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", advisors: "Danışman: Doç. Dr. Dionysis Goularas · Eş danışman: Prof. Dr. E. Erkan Korkmaz", desc: "Not Ortalaması: 4.00/4.00 (Birincilik, Tam Burslu). Tez: Küçük kohort verileri ile görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı." },
         { date: "2018 - 2020", title: "Yüksek Lisans (M.Sc.) - Bilgisayar Mühendisliği", company: "Yeditepe Üniversitesi", medium: "İngilizce Eğitim", desc: "Not Ortalaması: 3.86/4.00 (Birincilik). Tez: Derin Öğrenme Ağlarına (BERT) Dayalı Türkçe Soru Cevaplama Sistemi.", advisors: "Danışman: Doç. Dr. Dionysis Goularas", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
         { date: "2002 - 2007", title: "Lisans (B.Sc.) - Bilgisayar Mühendisliği", company: "Ege Üniversitesi", desc: "Not Ortalaması: 3.34/4.00 (Dördüncülük). Bilgisayar mühendisliği temel disiplinleri ve yazılım mimarisi eğitimi." }
       ],
@@ -249,7 +249,7 @@ export const t = {
       academicTrack: {
         kicker: "Academic Career",
         title: "Research, publications and teaching",
-        text: "Ph.D. in Computer Engineering from Yeditepe University (December 2026).",
+        text: "Ph.D. in Computer Engineering from Yeditepe University (2026).",
         items: [
           "Ph.D. GPA 4.00 / 4.00, ranked 1st",
           "6 peer-reviewed publications, two in SCIE Q2 journals (MDPI Applied Sciences)",
@@ -295,7 +295,7 @@ export const t = {
       summary: "Research Profile",
       interests: "Research Interests",
       interestList: "Machine Learning, Deep Learning, Computer Vision, Medical Image Analysis, Multimodal Learning, Domain Adaptation, Natural Language Processing, Large Language Models",
-      pdfSummary: "Ph.D. in Computer Engineering from Yeditepe University (December 2026; GPA 4.00/4.00, ranked 1st). Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data. Author of peer-reviewed publications in SCIE-indexed journals (MDPI Applied Sciences) and IEEE conferences; reviewer for the Turkish Journal of Electrical Engineering & Computer Sciences and the European Journal of Radiology. Guest lecturer at HSE University (Moscow) and for Yeditepe's university-wide multidisciplinary AI 401 course; teaching assistant for Artificial Intelligence, Machine Learning, Deep Learning, and Algorithm Analysis courses. 19+ years of industry R&D leadership supervising TÜBİTAK- and EU-funded projects."
+      pdfSummary: "Ph.D. in Computer Engineering from Yeditepe University (2026; GPA 4.00/4.00, ranked 1st). Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data. Author of peer-reviewed publications in SCIE-indexed journals (MDPI Applied Sciences) and IEEE conferences; reviewer for the Turkish Journal of Electrical Engineering & Computer Sciences and the European Journal of Radiology. Guest lecturer at HSE University (Moscow) and for Yeditepe's university-wide multidisciplinary AI 401 course; teaching assistant for Artificial Intelligence, Machine Learning, Deep Learning, and Algorithm Analysis courses. 19+ years of industry R&D leadership supervising TÜBİTAK- and EU-funded projects."
     },
     expertise: { title: "Areas of Expertise" },
     services: { title: "Consulting Services", subtitle: "Providing customized solutions as a Fractional CAIO and AI Strategy Consultant to propel your business into the future." },
@@ -354,7 +354,7 @@ export const t = {
         }
       ],
       education: [
-        { date: "2020 - Dec 2026", title: "Ph.D. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", advisors: "Advisor: Assoc. Prof. Dr. Dionysis Goularas · Co-advisor: Prof. Dr. E. Erkan Korkmaz", desc: "GPA: 4.00/4.00 (Ranked 1st, Full Scholarship). Thesis: Incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data." },
+        { date: "2020 - 2026", title: "Ph.D. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", advisors: "Advisor: Assoc. Prof. Dr. Dionysis Goularas · Co-advisor: Prof. Dr. E. Erkan Korkmaz", desc: "GPA: 4.00/4.00 (Ranked 1st, Full Scholarship). Thesis: Incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data." },
         { date: "2018 - 2020", title: "M.Sc. - Computer Engineering", company: "Yeditepe University", medium: "Taught in English", desc: "GPA: 3.86/4.00 (Ranked 1st). Thesis: A Turkish Question Answering System Based on Deep Learning Networks (BERT).", advisors: "Advisor: Assoc. Prof. Dr. Dionysis Goularas", thesisUrl: "theses/C_Balki_Gemirter_MSc_Thesis.pdf" },
         { date: "2002 - 2007", title: "B.Sc. - Computer Engineering", company: "Ege University", desc: "GPA: 3.34/4.00 (Ranked 4th). Education in core computer engineering disciplines and software architecture." }
       ],
