@@ -167,8 +167,6 @@ const CV_CSS = `
   .gpa-max { font-size: 9px; font-weight: 600; color: var(--muted); }
   .gpa-note { margin-left: auto; align-self: center; font-size: 7.8px; font-weight: 700; color: #B45309; background: #FEF3C7; border-radius: 50px; padding: 2px 7px; white-space: nowrap; }
   .thesis { border-top: 1px dashed var(--line); padding-top: 5px; font-size: 8.8px; line-height: 1.42; color: var(--body); }
-  .skills p { font-size: 9.2px; line-height: 1.45; color: var(--body); margin-bottom: 2px; }
-  .skills b { font-weight: 600; color: var(--accent); }
   .defense { margin-top: 4px; font-size: 8.8px; color: var(--body); }
   .defense b { color: var(--accent); }
   .thesis-label { display: block; font-size: 7.4px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1px; }
@@ -279,9 +277,6 @@ const generateHTML = (lang) => {
 
   <h2>${r.summary}</h2>
   <p class="summary">${summary}</p>
-
-  <h2>${data.ats.skills}</h2>
-  <div class="skills">${data.ats.skillGroups.map(g => `<p><b>${g.label}:</b> ${g.items}</p>`).join('')}</div>
 
   <h2>${r.experience}</h2>
   ${d.experienceGroups.map(group => {
