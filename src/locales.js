@@ -38,7 +38,7 @@ export const t = {
       academicTrack: {
         kicker: "Akademik Kariyer",
         title: "Araştırma, yayın ve öğretim",
-        text: "Bilgisayar Mühendisliği doktorası, Yeditepe Üniversitesi (Ph.D., 2026).",
+        text: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora mezunu (Ph.D., 2026).",
         items: [
           "Doktora not ortalaması 4.00 / 4.00, bölüm birincisi",
           "6 hakemli yayın; ikisi SCIE Q2 dergide (MDPI Applied Sciences)",
@@ -60,9 +60,9 @@ export const t = {
     about: {
       expYears: "19+", expText: "YIL KURUMSAL\nTECRÜBE", phdLabel: "Doktora", phdText: "DERECESİ (PhD)\nYEDİTEPE ÜNİV.",
       title: "CAIO ve Ar\u2011Ge Liderliği",
-      p1: "Doktoramı Yeditepe Üniversitesi Bilgisayar Mühendisliği Bölümünde 4.00 not ortalamasıyla tamamladım; kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahibim.",
+      p1: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora programından 4.00 not ortalamasıyla mezunum; kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahibim.",
       p2: "TEB ve Nortel/Netaş'ta edindiğim güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarımla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurdum, TÜBİTAK projelerine ve LLM uygulamalarına liderlik ettim. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanım.",
-      pdfSummary: "Doktorasını Yeditepe Üniversitesi Bilgisayar Mühendisliği Bölümünde (Ph.D., 4.00) tamamlayan Dr. Cavide Balkı GEMİRTER, kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahiptir. TEB ve Nortel/Netaş'ta edindiği güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarıyla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurmuş, TÜBİTAK projelerine ve LLM uygulamalarına liderlik etmiştir. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanlaşmıştır.",
+      pdfSummary: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora (Ph.D.) programından 4.00 not ortalamasıyla mezun olan Dr. Cavide Balkı GEMİRTER, kurumsal Ar-Ge yöneticiliği ve derin teknoloji girişimciliğinde 19 yılı aşkın köklü bir tecrübeye sahiptir. TEB ve Nortel/Netaş'ta edindiği güçlü kurumsal mühendislik temelinin üzerine, doktora araştırmalarıyla eş zamanlı olarak CEIBA Health, Bayegan, Agada Tech ve Vivoo gibi yenilikçi girişimlerde CAIO ve Yapay Zeka Direktörü olarak sıfırdan yapay zeka mimarileri kurmuş, TÜBİTAK projelerine ve LLM uygulamalarına liderlik etmiştir. Sağlık teknolojileri, finans ve emtia ticareti dikeylerinde ileri düzey yapay zeka araştırmalarını ölçeklenebilir ürünlere ve somut iş değerine dönüştürme konusunda uzmanlaşmıştır.",
       f1Title: "Akademik ve Sektörel Sentez", f1Desc: "Küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için Derin Öğrenme (DL) mimarilerinde ön bilgi kullanımı üzerine doktoramı tamamladım; uluslararası bilimsel yayınlara imza atıyorum.",
       f2Title: "Yapay Zeka ve Ürün Dönüşümü", f2Desc: "Müşteri sadakati, dolandırıcılık tespiti ve sağlık asistanları gibi kritik süreçlerde ölçülebilir ticari değer üreten AI çözümleri.",
       f3Title: "TÜBİTAK & Ar-Ge Proje Süpervizörlüğü", f3Desc: "TÜBİTAK TEYDEB (1501, 1832) ve AB Horizon 2020 destekli büyük ölçekli Ar-Ge projelerini başarıyla yöneterek hibe ve teşvik süreçlerine liderlik ettim."
@@ -84,7 +84,7 @@ export const t = {
       summary: "Araştırma Profili",
       interests: "Araştırma Alanları",
       interestList: "Makine Öğrenmesi, Derin Öğrenme, Bilgisayarlı Görü, Medikal Görüntü Analizi, Çok Modlu Öğrenme, Alan Uyarlama, Doğal Dil İşleme, Büyük Dil Modelleri",
-      pdfSummary: "Bilgisayar Mühendisliği doktorasını (Ph.D.) Yeditepe Üniversitesi'nde tamamladı (2026; 4.00/4.00, bölüm birincisi). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
+      pdfSummary: "Yeditepe Üniversitesi Bilgisayar Mühendisliği doktora (Ph.D.) programı mezunu (2026; 4.00/4.00, bölüm birincisi). Doktora araştırması, küçük kohort verileriyle görüntü tanıma ve tıbbi teşhis için derin öğrenme mimarilerinde ön bilgi kullanımı üzerinedir. SCIE endeksli dergilerde (MDPI Applied Sciences) ve IEEE konferanslarında hakemli yayın sahibi; Turkish Journal of Electrical Engineering & Computer Sciences ve European Journal of Radiology dergilerinde hakem. HSE University'de (Moskova) ve Yeditepe'nin üniversite geneli multidisipliner AI 401 dersinde misafir öğretim görevlisi; Yapay Zeka, Makine Öğrenmesi, Derin Öğrenme ve Algoritma Analizi derslerinde öğretim asistanı. TÜBİTAK ve AB destekli projeler yürütmüş 19+ yıllık endüstriyel Ar-Ge liderliği tecrübesine sahiptir."
     },
     expertise: { title: "Uzmanlık Alanlarım" },
     services: { title: "Danışmanlık Hizmetleri", subtitle: "Fractional CAIO ve AI Strateji Danışmanı olarak işletmenizi geleceğe taşıyan özelleştirilmiş çözümler sunuyorum." },
@@ -249,7 +249,7 @@ export const t = {
       academicTrack: {
         kicker: "Academic Career",
         title: "Research, publications and teaching",
-        text: "Ph.D. in Computer Engineering from Yeditepe University (2026).",
+        text: "Ph.D. graduate in Computer Engineering, Yeditepe University (2026).",
         items: [
           "Ph.D. GPA 4.00 / 4.00, ranked 1st",
           "6 peer-reviewed publications, two in SCIE Q2 journals (MDPI Applied Sciences)",
@@ -271,9 +271,9 @@ export const t = {
     about: {
       expYears: "19+", expText: "YEARS IN\nINDUSTRY", phdLabel: "Ph.D.", phdText: "DEGREE\nYEDITEPE UNIV.",
       title: "Chief AI Officer (CAIO) & R&D Leadership",
-      p1: "I hold a Ph.D. in Computer Engineering from Yeditepe University (4.00 GPA), combining over 19 years of enterprise R&D leadership with hands-on deep-tech entrepreneurship.",
+      p1: "I graduated from Yeditepe University with a Ph.D. in Computer Engineering (4.00 GPA) and combine over 19 years of enterprise R&D leadership with hands-on deep-tech entrepreneurship.",
       p2: "Building on a long-term engineering and R&D foundation at TEB and Nortel/Netaş, I have concurrently driven 0-to-1 AI product architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups including CEIBA Health, Bayegan, Agada Tech, and Vivoo, alongside my doctoral research. I specialize in translating complex AI research into scalable products and measurable business value across healthcare, finance, and commodity trading.",
-      pdfSummary: "Ph.D. in Computer Engineering from Yeditepe University (4.00 GPA) with 19+ years of enterprise R&D leadership and deep-tech entrepreneurship experience. Built upon a strong corporate engineering foundation at TEB and Nortel/Netaş, with concurrent leadership in 0-to-1 AI architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups (CEIBA Health, Bayegan, Agada Tech, Vivoo). Specialized in transforming advanced AI research into scalable products and measurable business value in healthcare, finance, and commodity trading.",
+      pdfSummary: "Ph.D. graduate in Computer Engineering from Yeditepe University (4.00 GPA) with 19+ years of enterprise R&D leadership and deep-tech entrepreneurship experience. Built upon a strong corporate engineering foundation at TEB and Nortel/Netaş, with concurrent leadership in 0-to-1 AI architectures, TÜBİTAK-funded projects, and LLM implementations as CAIO and AI Director across high-growth startups (CEIBA Health, Bayegan, Agada Tech, Vivoo). Specialized in transforming advanced AI research into scalable products and measurable business value in healthcare, finance, and commodity trading.",
       f1Title: "Academic & Industrial Synthesis", f1Desc: "Completed doctoral research on incorporating prior knowledge in Deep Learning (DL) architectures for image recognition and medical diagnosis with small cohort data, with publications in international scientific journals.",
       f2Title: "AI & Product Transformation", f2Desc: "Delivering AI solutions that generate measurable commercial value in critical processes like customer loyalty, fraud detection, and virtual health assistants.",
       f3Title: "TÜBİTAK & R&D Project Supervision", f3Desc: "Successfully managed large-scale R&D projects supported by TÜBİTAK TEYDEB (1501, 1832) and EU Horizon 2020, leading grant and incentive operations."
@@ -295,7 +295,7 @@ export const t = {
       summary: "Research Profile",
       interests: "Research Interests",
       interestList: "Machine Learning, Deep Learning, Computer Vision, Medical Image Analysis, Multimodal Learning, Domain Adaptation, Natural Language Processing, Large Language Models",
-      pdfSummary: "Ph.D. in Computer Engineering from Yeditepe University (2026; GPA 4.00/4.00, ranked 1st). Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data. Author of peer-reviewed publications in SCIE-indexed journals (MDPI Applied Sciences) and IEEE conferences; reviewer for the Turkish Journal of Electrical Engineering & Computer Sciences and the European Journal of Radiology. Guest lecturer at HSE University (Moscow) and for Yeditepe's university-wide multidisciplinary AI 401 course; teaching assistant for Artificial Intelligence, Machine Learning, Deep Learning, and Algorithm Analysis courses. 19+ years of industry R&D leadership supervising TÜBİTAK- and EU-funded projects."
+      pdfSummary: "Ph.D. graduate in Computer Engineering from Yeditepe University (2026; GPA 4.00/4.00, ranked 1st). Doctoral research on incorporating prior knowledge into deep learning architectures for image recognition and medical diagnosis with small cohort data. Author of peer-reviewed publications in SCIE-indexed journals (MDPI Applied Sciences) and IEEE conferences; reviewer for the Turkish Journal of Electrical Engineering & Computer Sciences and the European Journal of Radiology. Guest lecturer at HSE University (Moscow) and for Yeditepe's university-wide multidisciplinary AI 401 course; teaching assistant for Artificial Intelligence, Machine Learning, Deep Learning, and Algorithm Analysis courses. 19+ years of industry R&D leadership supervising TÜBİTAK- and EU-funded projects."
     },
     expertise: { title: "Areas of Expertise" },
     services: { title: "Consulting Services", subtitle: "Providing customized solutions as a Fractional CAIO and AI Strategy Consultant to propel your business into the future." },
